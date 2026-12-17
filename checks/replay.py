@@ -18,6 +18,8 @@ def evaluate(key, serialized):
     require((m["variant"], m["quant"], m["mirror"], m["nw"], m["ni"]) ==
             (system, regime, mirror, int(nw), int(ni)), "case key")
     W, D = range(int(nw)), range(int(ni))
+    require(system in ("S", "A", "A0", "F"), "unknown variant")
+    anderson = system in ("A", "A0")
     rigid = system == "F"
     R = {tuple(edge) for edge in m["R"]}
     require(all(i in W and j in W for i, j in R), "edge")
@@ -50,17 +52,19 @@ def evaluate(key, serialized):
         visible.append(mask)
         require(P[w] <= set(props), "indices")
         require(all((top ^ f) not in P[w] for f in P[w]), "A1a")
-        if system != "A":
+        if not anderson:
             require(len(P[w])*2 == len(props), "A1")
         require(all(f & mask & ~g for f in P[w] for g in props if g not in P[w]), "A2")
     for i, j in R:
-        require(P[i] <= P[j] and (system != "A" or P[i] == P[j]), "A4")
+        require(P[i] <= P[j], "A4a" if anderson else "A4")
+        if system == "A":  # archived A is the strengthened version
+            require(P[j] <= P[i], "A4b")
 
     def necessary(w, f, x):
         return all(f & bit(v, x) for v in succ[w])
 
     def essence(w, f, x):
-        if system == "A":
+        if anderson:
             return all(necessary(w, g, x) == (not (f & visible[w] & ~g)) for g in props)
         return bool(f & bit(w, x)) and all(not (f & visible[w] & ~g)
                                            for g in props if g & bit(w, x))
@@ -70,7 +74,7 @@ def evaluate(key, serialized):
                    for f in props if essence(w, f, x))
 
     def god(w, x):
-        if system == "A":
+        if anderson:
             return all((f in P[w]) == necessary(w, f, x) for f in props)
         return all(f & bit(w, x) for f in P[w])
 

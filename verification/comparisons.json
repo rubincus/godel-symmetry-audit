@@ -1,0 +1,334 @@
+{
+  "anderson_s4": {
+    "excluded_successor_rows": [
+      [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          0
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ]
+    ],
+    "fork_models_with_A4b": 0,
+    "fork_models_without_A4b": 2,
+    "labelled": 29,
+    "with_A4b": 26,
+    "without_A4b": 29
+  },
+  "comparison": {
+    "cases": 312,
+    "cases_with_changed_counts": [
+      {
+        "cls": "K",
+        "mirror": "b",
+        "ni": "2",
+        "nw": "3",
+        "quant": "act",
+        "with_A4b": 39,
+        "without_A4b": 41
+      },
+      {
+        "cls": "K",
+        "mirror": "none",
+        "ni": "1",
+        "nw": "3",
+        "quant": "act",
+        "with_A4b": 17,
+        "without_A4b": 19
+      },
+      {
+        "cls": "K",
+        "mirror": "none",
+        "ni": "2",
+        "nw": "3",
+        "quant": "act",
+        "with_A4b": 17,
+        "without_A4b": 19
+      },
+      {
+        "cls": "K",
+        "mirror": "none",
+        "ni": "1",
+        "nw": "4",
+        "quant": "act",
+        "with_A4b": 140,
+        "without_A4b": 164
+      },
+      {
+        "cls": "K",
+        "mirror": "b",
+        "ni": "2",
+        "nw": "3",
+        "quant": "pos",
+        "with_A4b": 39,
+        "without_A4b": 41
+      },
+      {
+        "cls": "K",
+        "mirror": "none",
+        "ni": "1",
+        "nw": "3",
+        "quant": "pos",
+        "with_A4b": 17,
+        "without_A4b": 19
+      },
+      {
+        "cls": "K",
+        "mirror": "none",
+        "ni": "2",
+        "nw": "3",
+        "quant": "pos",
+        "with_A4b": 17,
+        "without_A4b": 19
+      },
+      {
+        "cls": "K",
+        "mirror": "none",
+        "ni": "1",
+        "nw": "4",
+        "quant": "pos",
+        "with_A4b": 140,
+        "without_A4b": 164
+      },
+      {
+        "cls": "KT",
+        "mirror": "b",
+        "ni": "2",
+        "nw": "3",
+        "quant": "act",
+        "with_A4b": 12,
+        "without_A4b": 13
+      },
+      {
+        "cls": "KT",
+        "mirror": "none",
+        "ni": "1",
+        "nw": "3",
+        "quant": "act",
+        "with_A4b": 8,
+        "without_A4b": 9
+      },
+      {
+        "cls": "KT",
+        "mirror": "none",
+        "ni": "2",
+        "nw": "3",
+        "quant": "act",
+        "with_A4b": 8,
+        "without_A4b": 9
+      },
+      {
+        "cls": "KT",
+        "mirror": "none",
+        "ni": "1",
+        "nw": "4",
+        "quant": "act",
+        "with_A4b": 32,
+        "without_A4b": 40
+      },
+      {
+        "cls": "KT",
+        "mirror": "b",
+        "ni": "2",
+        "nw": "3",
+        "quant": "pos",
+        "with_A4b": 12,
+        "without_A4b": 13
+      },
+      {
+        "cls": "KT",
+        "mirror": "none",
+        "ni": "1",
+        "nw": "3",
+        "quant": "pos",
+        "with_A4b": 8,
+        "without_A4b": 9
+      },
+      {
+        "cls": "KT",
+        "mirror": "none",
+        "ni": "2",
+        "nw": "3",
+        "quant": "pos",
+        "with_A4b": 8,
+        "without_A4b": 9
+      },
+      {
+        "cls": "KT",
+        "mirror": "none",
+        "ni": "1",
+        "nw": "4",
+        "quant": "pos",
+        "with_A4b": 32,
+        "without_A4b": 40
+      },
+      {
+        "cls": "S4",
+        "mirror": "b",
+        "ni": "2",
+        "nw": "3",
+        "quant": "act",
+        "with_A4b": 8,
+        "without_A4b": 9
+      },
+      {
+        "cls": "S4",
+        "mirror": "none",
+        "ni": "1",
+        "nw": "3",
+        "quant": "act",
+        "with_A4b": 8,
+        "without_A4b": 9
+      },
+      {
+        "cls": "S4",
+        "mirror": "none",
+        "ni": "2",
+        "nw": "3",
+        "quant": "act",
+        "with_A4b": 8,
+        "without_A4b": 9
+      },
+      {
+        "cls": "S4",
+        "mirror": "none",
+        "ni": "1",
+        "nw": "4",
+        "quant": "act",
+        "with_A4b": 25,
+        "without_A4b": 33
+      },
+      {
+        "cls": "S4",
+        "mirror": "b",
+        "ni": "2",
+        "nw": "3",
+        "quant": "pos",
+        "with_A4b": 8,
+        "without_A4b": 9
+      },
+      {
+        "cls": "S4",
+        "mirror": "none",
+        "ni": "1",
+        "nw": "3",
+        "quant": "pos",
+        "with_A4b": 8,
+        "without_A4b": 9
+      },
+      {
+        "cls": "S4",
+        "mirror": "none",
+        "ni": "2",
+        "nw": "3",
+        "quant": "pos",
+        "with_A4b": 8,
+        "without_A4b": 9
+      },
+      {
+        "cls": "S4",
+        "mirror": "none",
+        "ni": "1",
+        "nw": "4",
+        "quant": "pos",
+        "with_A4b": 25,
+        "without_A4b": 33
+      }
+    ],
+    "cells": 30,
+    "frame_queries": 26070,
+    "outcomes_without_A4b": {
+      "-": 1140,
+      "V": 1186,
+      "x": 794
+    },
+    "sat_with_A4b": 2680,
+    "sat_without_A4b": 2784,
+    "target_differences": 0
+  },
+  "scott": [
+    {
+      "disagreements": 0,
+      "models": 1,
+      "pointed_models": 1,
+      "possible_absence_without_positive_complement": 0,
+      "worlds": 1
+    },
+    {
+      "disagreements": 0,
+      "models": 9,
+      "pointed_models": 18,
+      "possible_absence_without_positive_complement": 8,
+      "worlds": 2
+    },
+    {
+      "disagreements": 0,
+      "models": 218,
+      "pointed_models": 654,
+      "possible_absence_without_positive_complement": 456,
+      "worlds": 3
+    }
+  ],
+  "wernhard": [
+    {
+      "admissible": 1,
+      "disagreements": 0,
+      "globally_valid": 1,
+      "pointed_frames": 1,
+      "worlds": 1
+    },
+    {
+      "admissible": 5,
+      "disagreements": 0,
+      "globally_valid": 3,
+      "pointed_frames": 10,
+      "worlds": 2
+    },
+    {
+      "admissible": 61,
+      "disagreements": 0,
+      "globally_valid": 10,
+      "pointed_frames": 183,
+      "worlds": 3
+    },
+    {
+      "admissible": 2313,
+      "disagreements": 0,
+      "globally_valid": 41,
+      "pointed_frames": 9252,
+      "worlds": 4
+    }
+  ]
+}

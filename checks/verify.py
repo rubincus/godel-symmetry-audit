@@ -6,6 +6,7 @@ import json
 from collections import Counter, defaultdict
 from pathlib import Path
 import replay
+import comparisons
 
 ROOT = Path(__file__).resolve().parents[1]
 B1 = ROOT / "runs/RUN_20261217_101109_full"
@@ -115,8 +116,13 @@ if __name__ == "__main__":
     info = read_json(V/"four_worlds.json")
     expect((info["z3_calls"],info["admitting_labelled"],info["disagreements"],info["unknown"])
            == (6088,2313,0,0), "four-world result")
-    if (V/"MANIFEST.sha256").exists():
-        print("Additional verification files checked:", manifest(V))
+    print("Additional verification files checked:", manifest(V))
+    expected = read_json(V / "comparisons.json")
+    actual = comparisons.calculate(V / "anderson_a4a")
+    expect(actual == expected, "finite comparisons")
+    print("Anderson: 312 paired cases. Frame counts differ in 24 cases. All 3,120 verdicts agree.")
+    print("S4: 29 vs 26 labelled frames. Scott: 673 pointed models. Wernhard: 9,446 pointed frames.")
+    replay.main(V / "anderson_a4a")
 
     # Compare regenerated rows with the supplied evidence. Ignore machine times and
     # solver-dependent witness summaries. Compare the full ablation verdicts.
