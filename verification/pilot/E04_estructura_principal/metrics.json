@@ -1,0 +1,70 @@
+{
+  "exp": "E04_estructura_principal",
+  "device": "cpu",
+  "threads": 16,
+  "mode": "pilot",
+  "seed": 20261213,
+  "estado": "CIERRA",
+  "metricas": {
+    "n_tareas": 200
+  },
+  "checks": [
+    {
+      "claim_id": "T2",
+      "descripcion": "casos (clase, regimen, tamano) de S con algun modelo no principal (se espera 0)",
+      "valor": 0.0,
+      "op": "<=",
+      "tolerancia": 0,
+      "tipo": "ejemplo",
+      "cumple": true
+    },
+    {
+      "claim_id": "T2",
+      "descripcion": "idem sin A5: la principalidad no depende de A5 (se espera 0)",
+      "valor": 0.0,
+      "op": "<=",
+      "tolerancia": 0,
+      "tipo": "ejemplo",
+      "cumple": true
+    },
+    {
+      "claim_id": "C2",
+      "descripcion": "casos sin A3 con un modelo no principal (se espera >= 1)",
+      "valor": 8.0,
+      "op": ">=",
+      "tolerancia": 1,
+      "tipo": "contraejemplo",
+      "cumple": true
+    },
+    {
+      "claim_id": "C2",
+      "descripcion": "casos sin A3 pero con A6 que admiten un modelo no principal (se espera 0)",
+      "valor": 0.0,
+      "op": "<=",
+      "tolerancia": 0,
+      "tipo": "ejemplo",
+      "cumple": true
+    },
+    {
+      "claim_id": "C3",
+      "descripcion": "casos de Anderson con un modelo no principal (se espera >= 1)",
+      "valor": 16.0,
+      "op": ">=",
+      "tolerancia": 1,
+      "tipo": "contraejemplo",
+      "cumple": true
+    }
+  ],
+  "meta": {
+    "id": "E04",
+    "titulo": "Positividad principal en modelos finitos de S y necesidad de A3",
+    "claims": [
+      "T2",
+      "C2",
+      "C3"
+    ],
+    "tipo": "ejemplo",
+    "prefiere": "cpu"
+  },
+  "tiempo_s": 0.557
+}

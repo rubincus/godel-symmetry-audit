@@ -1,0 +1,72 @@
+{
+  "exp": "E07_ateismo_godeliano",
+  "device": "cpu",
+  "threads": 16,
+  "mode": "pilot",
+  "seed": 20261213,
+  "estado": "CIERRA",
+  "metricas": {
+    "n_tareas": 160,
+    "S_b_consistentes": 8,
+    "A_b_consistentes": 32
+  },
+  "checks": [
+    {
+      "claim_id": "T11",
+      "descripcion": "modelos de S_b con nw*ni <= 2 (se espera 0)",
+      "valor": 0.0,
+      "op": "<=",
+      "tolerancia": 0,
+      "tipo": "contraejemplo",
+      "cumple": true
+    },
+    {
+      "claim_id": "T11",
+      "descripcion": "casos de S_b con modelo (se espera >= 1, desde un mundo reflexivo con 3 individuos)",
+      "valor": 8.0,
+      "op": ">=",
+      "tolerancia": 1,
+      "tipo": "ejemplo",
+      "cumple": true
+    },
+    {
+      "claim_id": "T11",
+      "descripcion": "modelos de S_b con positividad principal (se espera 0)",
+      "valor": 0.0,
+      "op": "<=",
+      "tolerancia": 0,
+      "tipo": "contraejemplo",
+      "cumple": true
+    },
+    {
+      "claim_id": "T10",
+      "descripcion": "casos consistentes de S_b donde Cs (nec ~exists x G x) tiene contramodelo (se espera 0)",
+      "valor": 0.0,
+      "op": "<=",
+      "tolerancia": 0,
+      "tipo": "ejemplo",
+      "cumple": true
+    },
+    {
+      "claim_id": "T12",
+      "descripcion": "modelos finitos de S_b + A6 (se espera 0)",
+      "valor": 0.0,
+      "op": "<=",
+      "tolerancia": 0,
+      "tipo": "contraejemplo",
+      "cumple": true
+    }
+  ],
+  "meta": {
+    "id": "E07",
+    "titulo": "Ateismo godeliano: consistencia y validez del argumento inverso con P(~G)",
+    "claims": [
+      "T10",
+      "T11",
+      "T12"
+    ],
+    "tipo": "contraejemplo",
+    "prefiere": "cpu"
+  },
+  "tiempo_s": 0.606
+}

@@ -1,0 +1,103 @@
+{
+  "exp": "E05_rejilla_simetria",
+  "device": "cpu",
+  "threads": 16,
+  "mode": "pilot",
+  "seed": 20261213,
+  "estado": "CIERRA",
+  "metricas": {
+    "n_tareas": 450,
+    "celdas": 90,
+    "inestables": 0
+  },
+  "checks": [
+    {
+      "claim_id": "T3",
+      "descripcion": "P1 valido en S en toda clase y regimen (1 = si)",
+      "valor": 1.0,
+      "op": ">=",
+      "tolerancia": 1,
+      "tipo": "ejemplo",
+      "cumple": true
+    },
+    {
+      "claim_id": "T3",
+      "descripcion": "P1s refutado en S en K, KT y S4 (1 = si)",
+      "valor": 1.0,
+      "op": ">=",
+      "tolerancia": 1,
+      "tipo": "contraejemplo",
+      "cumple": true
+    },
+    {
+      "claim_id": "T4",
+      "descripcion": "colapso modal en S exactamente en las clases simetricas (1 = si)",
+      "valor": 1.0,
+      "op": ">=",
+      "tolerancia": 1,
+      "tipo": "ejemplo",
+      "cumple": true
+    },
+    {
+      "claim_id": "T5",
+      "descripcion": "existencia necesaria: S y A en clases simetricas, F en todas (1 = si)",
+      "valor": 1.0,
+      "op": ">=",
+      "tolerancia": 1,
+      "tipo": "ejemplo",
+      "cumple": true
+    },
+    {
+      "claim_id": "T6",
+      "descripcion": "espejo c (P(~NE)): inconsistente en A y en F posibilista, consistente en S y en F actualista (1 = si)",
+      "valor": 1.0,
+      "op": ">=",
+      "tolerancia": 1,
+      "tipo": "contraejemplo",
+      "cumple": true
+    },
+    {
+      "claim_id": "M1",
+      "descripcion": "celdas con un veredicto no monotono (x en un tamano y V en uno mayor; se espera 0)",
+      "valor": 0.0,
+      "op": "<=",
+      "tolerancia": 0,
+      "tipo": "modelacion",
+      "cumple": true
+    },
+    {
+      "claim_id": "M2",
+      "descripcion": "fraccion de celdas sin veredicto desconocido",
+      "valor": 1.0,
+      "op": ">=",
+      "tolerancia": 1.0,
+      "tipo": "modelacion",
+      "cumple": true
+    },
+    {
+      "claim_id": "M3",
+      "descripcion": "numero de celdas (variante x clase x regimen x teoria) auditadas",
+      "valor": 90.0,
+      "op": ">=",
+      "tolerancia": 90,
+      "tipo": "modelacion",
+      "cumple": true
+    }
+  ],
+  "meta": {
+    "id": "E05",
+    "titulo": "Rejilla de simetria: variante x clase x cuantificacion x espejo x enunciado",
+    "claims": [
+      "T3",
+      "T4",
+      "T5",
+      "T6",
+      "M1",
+      "M2",
+      "M3"
+    ],
+    "tipo": "modelacion",
+    "prefiere": "cpu"
+  },
+  "tiempo_s": 0.832
+}

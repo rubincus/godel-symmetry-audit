@@ -1,0 +1,1068 @@
+{
+  "A|K|P1|act|2x2": {
+    "necesarios": "A2|A3",
+    "testigos": {
+      "A2": "w=1 R[0>0;1>0] G[0:0;1:0]",
+      "A3": "w=1 R[0>0;0>1;1>0] G[0:;1:0]"
+    },
+    "valido": "valid"
+  },
+  "A|K|P1|act|2x3": {
+    "necesarios": "A2|A3",
+    "testigos": {
+      "A2": "w=1 R[0>0;1>0] G[0:2;1:2]",
+      "A3": "w=1 R[0>0;0>1;1>0] G[0:;1:0]"
+    },
+    "valido": "valid"
+  },
+  "A|K|P1|act|3x2": {
+    "necesarios": "A2|A3",
+    "testigos": {
+      "A2": "w=1 R[0>0;1>0] G[0:0;1:0;2:]",
+      "A3": "w=1 R[0>0;0>1;1>0;2>0] G[0:;1:1;2:1]"
+    },
+    "valido": "valid"
+  },
+  "A|K|P1|act|3x3": {
+    "necesarios": "A2|A3",
+    "testigos": {
+      "A2": "w=1 R[0>0;1>0] G[0:2;1:2;2:]",
+      "A3": "w=1 R[0>0;0>1;1>0;2>0] G[0:;1:0;2:0]"
+    },
+    "valido": "valid"
+  },
+  "A|K|P1|pos|2x2": {
+    "necesarios": "A3",
+    "testigos": {
+      "A3": "w=1 R[0>0;0>1;1>0] G[0:;1:0]"
+    },
+    "valido": "valid"
+  },
+  "A|K|P1|pos|2x3": {
+    "necesarios": "A3",
+    "testigos": {
+      "A3": "w=1 R[0>0;0>1;1>0] G[0:;1:1]"
+    },
+    "valido": "valid"
+  },
+  "A|K|P1|pos|3x2": {
+    "necesarios": "A3",
+    "testigos": {
+      "A3": "w=1 R[0>0;0>1;1>0;2>0] G[0:;1:0;2:0]"
+    },
+    "valido": "valid"
+  },
+  "A|K|P1|pos|3x3": {
+    "necesarios": "A3",
+    "testigos": {
+      "A3": "w=1 R[0>0;0>1;1>0;2>0] G[0:;1:1;2:1]"
+    },
+    "valido": "valid"
+  },
+  "A|KB|C|act|2x2": {
+    "necesarios": "A1|A2|A3",
+    "testigos": {
+      "A1": "w=0 R[0>0] G[0:;1:01]",
+      "A2": "w=0 R[0>0] G[0:1;1:]",
+      "A3": "w=0 R[0>0;0>1;1>0] G[0:;1:1]"
+    },
+    "valido": "valid"
+  },
+  "A|KB|C|act|2x3": {
+    "necesarios": "A1|A2|A3",
+    "testigos": {
+      "A1": "w=0 R[0>0] G[0:;1:012]",
+      "A2": "w=0 R[0>0] G[0:0;1:]",
+      "A3": "w=0 R[0>0;0>1;1>0] G[0:;1:]"
+    },
+    "valido": "valid"
+  },
+  "A|KB|C|act|3x2": {
+    "necesarios": "A1|A2|A3",
+    "testigos": {
+      "A1": "w=0 R[0>0] G[0:;1:01;2:01]",
+      "A2": "w=0 R[0>0] G[0:1;1:;2:]",
+      "A3": "w=0 R[0>0;0>1;0>2;1>0;2>0] G[0:;1:1;2:1]"
+    },
+    "valido": "valid"
+  },
+  "A|KB|C|act|3x3": {
+    "necesarios": "A1|A2|A3",
+    "testigos": {
+      "A1": "w=0 R[0>0] G[0:;1:012;2:012]",
+      "A2": "w=0 R[0>0] G[0:2;1:;2:]",
+      "A3": "w=0 R[0>0;0>1;0>2;1>0;2>0] G[0:;1:2;2:2]"
+    },
+    "valido": "valid"
+  },
+  "A|KB|C|pos|2x2": {
+    "necesarios": "A1|A2|A3",
+    "testigos": {
+      "A1": "w=0 R[0>0] G[0:;1:01]",
+      "A2": "w=0 R[0>0;1>1] G[0:;1:0]",
+      "A3": "w=0 R[0>0;0>1;1>0] G[0:;1:]"
+    },
+    "valido": "valid"
+  },
+  "A|KB|C|pos|2x3": {
+    "necesarios": "A1|A2|A3",
+    "testigos": {
+      "A1": "w=0 R[0>0] G[0:;1:012]",
+      "A2": "w=0 R[0>0;1>1] G[0:;1:1]",
+      "A3": "w=0 R[0>0;0>1;1>0] G[0:;1:]"
+    },
+    "valido": "valid"
+  },
+  "A|KB|C|pos|3x2": {
+    "necesarios": "A1|A2|A3",
+    "testigos": {
+      "A1": "w=0 R[0>0] G[0:;1:01;2:01]",
+      "A2": "w=0 R[0>0;1>1] G[0:;1:0;2:]",
+      "A3": "w=0 R[0>0;0>1;0>2;1>0;2>0] G[0:;1:;2:]"
+    },
+    "valido": "valid"
+  },
+  "A|KB|C|pos|3x3": {
+    "necesarios": "A1|A2|A3",
+    "testigos": {
+      "A1": "w=0 R[0>0] G[0:;1:012;2:012]",
+      "A2": "w=0 R[0>0;1>1] G[0:;1:1;2:]",
+      "A3": "w=0 R[0>0;0>1;0>2;1>0;2>0] G[0:;1:;2:]"
+    },
+    "valido": "valid"
+  },
+  "A|KT|P1|act|2x2": {
+    "necesarios": "A2",
+    "testigos": {
+      "A2": "w=0 R[0>0;0>1;1>0;1>1] G[0:0;1:0]"
+    },
+    "valido": "valid"
+  },
+  "A|KT|P1|act|2x3": {
+    "necesarios": "A2",
+    "testigos": {
+      "A2": "w=0 R[0>0;0>1;1>0;1>1] G[0:2;1:2]"
+    },
+    "valido": "valid"
+  },
+  "A|KT|P1|act|3x2": {
+    "necesarios": "A2|A3",
+    "testigos": {
+      "A2": "w=0 R[0>0;0>1;1>0;1>1;2>2] G[0:0;1:0;2:]",
+      "A3": "w=2 R[0>0;0>1;0>2;1>0;1>1;1>2;2>0;2>2] G[0:;1:;2:0]"
+    },
+    "valido": "valid"
+  },
+  "A|KT|P1|act|3x3": {
+    "necesarios": "A2|A3",
+    "testigos": {
+      "A2": "w=0 R[0>0;0>1;1>0;1>1;2>2] G[0:2;1:2;2:]",
+      "A3": "w=2 R[0>0;0>1;0>2;1>0;1>1;1>2;2>0;2>2] G[0:;1:;2:1]"
+    },
+    "valido": "valid"
+  },
+  "A|KT|P1|pos|2x2": {
+    "necesarios": "",
+    "testigos": {},
+    "valido": "valid"
+  },
+  "A|KT|P1|pos|2x3": {
+    "necesarios": "",
+    "testigos": {},
+    "valido": "valid"
+  },
+  "A|KT|P1|pos|3x2": {
+    "necesarios": "A3",
+    "testigos": {
+      "A3": "w=2 R[0>0;0>1;0>2;1>0;1>1;1>2;2>0;2>2] G[0:;1:;2:0]"
+    },
+    "valido": "valid"
+  },
+  "A|KT|P1|pos|3x3": {
+    "necesarios": "A3",
+    "testigos": {
+      "A3": "w=2 R[0>0;0>1;0>2;1>0;1>1;1>2;2>0;2>2] G[0:;1:;2:0]"
+    },
+    "valido": "valid"
+  },
+  "A|S5|C|act|2x2": {
+    "necesarios": "A1|A2|A3",
+    "testigos": {
+      "A1": "w=0 R[0>0;0>1;1>0;1>1] G[0:;1:]",
+      "A2": "w=0 R[0>0;0>1;1>0;1>1] G[0:1;1:1]",
+      "A3": "w=0 R[0>0;0>1;1>0;1>1] G[0:;1:]"
+    },
+    "valido": "valid"
+  },
+  "A|S5|C|act|2x3": {
+    "necesarios": "A1|A2|A3",
+    "testigos": {
+      "A1": "w=0 R[0>0;0>1;1>0;1>1] G[0:;1:]",
+      "A2": "w=0 R[0>0;0>1;1>0;1>1] G[0:1;1:1]",
+      "A3": "w=0 R[0>0;0>1;1>0;1>1] G[0:;1:]"
+    },
+    "valido": "valid"
+  },
+  "A|S5|C|act|3x2": {
+    "necesarios": "A1|A2|A3",
+    "testigos": {
+      "A1": "w=0 R[0>0;0>1;0>2;1>0;1>1;1>2;2>0;2>1;2>2] G[0:;1:;2:]",
+      "A2": "w=0 R[0>0;0>1;0>2;1>0;1>1;1>2;2>0;2>1;2>2] G[0:0;1:0;2:0]",
+      "A3": "w=0 R[0>0;0>1;0>2;1>0;1>1;1>2;2>0;2>1;2>2] G[0:;1:;2:]"
+    },
+    "valido": "valid"
+  },
+  "A|S5|C|act|3x3": {
+    "necesarios": "A1|A2|A3",
+    "testigos": {
+      "A1": "w=0 R[0>0;0>1;0>2;1>0;1>1;1>2;2>0;2>1;2>2] G[0:;1:;2:]",
+      "A2": "w=0 R[0>0;0>1;0>2;1>0;1>1;1>2;2>0;2>1;2>2] G[0:0;1:0;2:0]",
+      "A3": "w=0 R[0>0;0>1;0>2;1>0;1>1;1>2;2>0;2>1;2>2] G[0:;1:;2:]"
+    },
+    "valido": "valid"
+  },
+  "A|S5|C|pos|2x2": {
+    "necesarios": "A1|A2|A3",
+    "testigos": {
+      "A1": "w=0 R[0>0;0>1;1>0;1>1] G[0:;1:]",
+      "A2": "w=0 R[0>0;1>1] G[0:;1:0]",
+      "A3": "w=0 R[0>0;0>1;1>0;1>1] G[0:;1:]"
+    },
+    "valido": "valid"
+  },
+  "A|S5|C|pos|2x3": {
+    "necesarios": "A1|A2|A3",
+    "testigos": {
+      "A1": "w=0 R[0>0;0>1;1>0;1>1] G[0:;1:]",
+      "A2": "w=0 R[0>0;1>1] G[0:;1:0]",
+      "A3": "w=0 R[0>0;0>1;1>0;1>1] G[0:;1:]"
+    },
+    "valido": "valid"
+  },
+  "A|S5|C|pos|3x2": {
+    "necesarios": "A1|A2|A3",
+    "testigos": {
+      "A1": "w=0 R[0>0;0>1;0>2;1>0;1>1;1>2;2>0;2>1;2>2] G[0:;1:;2:]",
+      "A2": "w=0 R[0>0;0>1;1>0;1>1;2>2] G[0:;1:;2:0]",
+      "A3": "w=0 R[0>0;0>1;0>2;1>0;1>1;1>2;2>0;2>1;2>2] G[0:;1:;2:]"
+    },
+    "valido": "valid"
+  },
+  "A|S5|C|pos|3x3": {
+    "necesarios": "A1|A2|A3",
+    "testigos": {
+      "A1": "w=0 R[0>0;0>1;0>2;1>0;1>1;1>2;2>0;2>1;2>2] G[0:;1:;2:]",
+      "A2": "w=0 R[0>0;0>1;1>0;1>1;2>2] G[0:;1:;2:0]",
+      "A3": "w=0 R[0>0;0>1;0>2;1>0;1>1;1>2;2>0;2>1;2>2] G[0:;1:;2:]"
+    },
+    "valido": "valid"
+  },
+  "F|K|C|act|2x2": {
+    "necesarios": "A1|A2|A4|A5",
+    "testigos": {
+      "A1": "w=0 R[0>0] G[0:;1:]",
+      "A2": "w=0 R[0>0] G[0:;1:1]",
+      "A4": "w=0 R[0>1;1>0] G[0:0;1:1]",
+      "A5": "w=0 R[0>0;0>1;1>0] G[0:0;1:0]"
+    },
+    "valido": "valid"
+  },
+  "F|K|C|act|2x3": {
+    "necesarios": "A1|A2|A3|A4|A5",
+    "testigos": {
+      "A1": "w=0 R[0>0] G[0:;1:]",
+      "A2": "w=0 R[0>0] G[0:;1:2]",
+      "A3": "w=0 R[0>0;1>0] G[0:;1:]",
+      "A4": "w=0 R[0>1;1>0] G[0:2;1:0]",
+      "A5": "w=0 R[0>0;0>1;1>0] G[0:2;1:2]"
+    },
+    "valido": "valid"
+  },
+  "F|K|C|act|3x2": {
+    "necesarios": "A1|A2|A4|A5",
+    "testigos": {
+      "A1": "w=0 R[0>0] G[0:;1:;2:]",
+      "A2": "w=0 R[0>0] G[0:;1:0;2:0]",
+      "A4": "w=0 R[0>1;1>0;2>0] G[0:0;1:1;2:1]",
+      "A5": "w=0 R[0>0;0>1;1>0;2>0] G[0:1;1:1;2:1]"
+    },
+    "valido": "valid"
+  },
+  "F|K|C|act|3x3": {
+    "necesarios": "A1|A2|A3|A4|A5",
+    "testigos": {
+      "A1": "w=0 R[0>0] G[0:;1:;2:]",
+      "A2": "w=0 R[0>0] G[0:;1:1;2:0]",
+      "A3": "w=0 R[0>0;1>0;2>0] G[0:;1:;2:]",
+      "A4": "w=0 R[0>1;1>0;2>0] G[0:0;1:2;2:0]",
+      "A5": "w=0 R[0>0;0>1;1>0;2>0] G[0:1;1:1;2:1]"
+    },
+    "valido": "valid"
+  },
+  "F|K|C|pos|2x2": {
+    "necesarios": "A1",
+    "testigos": {
+      "A1": "w=0 R[0>0] G[0:;1:]"
+    },
+    "valido": "valid"
+  },
+  "F|K|C|pos|2x3": {
+    "necesarios": "A1|A3",
+    "testigos": {
+      "A1": "w=0 R[0>0] G[0:;1:]",
+      "A3": "w=0 R[0>0;1>0] G[0:;1:]"
+    },
+    "valido": "valid"
+  },
+  "F|K|C|pos|3x2": {
+    "necesarios": "A1",
+    "testigos": {
+      "A1": "w=0 R[0>0] G[0:;1:;2:]"
+    },
+    "valido": "valid"
+  },
+  "F|K|C|pos|3x3": {
+    "necesarios": "A1|A3",
+    "testigos": {
+      "A1": "w=0 R[0>0] G[0:;1:;2:]",
+      "A3": "w=0 R[0>0;1>0;2>0] G[0:;1:;2:]"
+    },
+    "valido": "valid"
+  },
+  "F|K|MC|act|2x2": {
+    "necesarios": "",
+    "testigos": {},
+    "valido": "countermodel"
+  },
+  "F|K|MC|act|2x3": {
+    "necesarios": "",
+    "testigos": {},
+    "valido": "countermodel"
+  },
+  "F|K|MC|act|3x2": {
+    "necesarios": "",
+    "testigos": {},
+    "valido": "countermodel"
+  },
+  "F|K|MC|act|3x3": {
+    "necesarios": "",
+    "testigos": {},
+    "valido": "countermodel"
+  },
+  "F|K|MC|pos|2x2": {
+    "necesarios": "",
+    "testigos": {},
+    "valido": "countermodel"
+  },
+  "F|K|MC|pos|2x3": {
+    "necesarios": "",
+    "testigos": {},
+    "valido": "countermodel"
+  },
+  "F|K|MC|pos|3x2": {
+    "necesarios": "",
+    "testigos": {},
+    "valido": "countermodel"
+  },
+  "F|K|MC|pos|3x3": {
+    "necesarios": "",
+    "testigos": {},
+    "valido": "countermodel"
+  },
+  "F|K|P1|act|2x2": {
+    "necesarios": "A1|A4|A5",
+    "testigos": {
+      "A1": "w=0 R[0>1] G[0:0;1:]",
+      "A4": "w=0 R[0>1;1>0] G[0:1;1:0]",
+      "A5": "w=0 R[0>0;0>1;1>0] G[0:1;1:1]"
+    },
+    "valido": "valid"
+  },
+  "F|K|P1|act|2x3": {
+    "necesarios": "A1|A4|A5",
+    "testigos": {
+      "A1": "w=0 R[0>1] G[0:012;1:]",
+      "A4": "w=0 R[0>1;1>0] G[0:0;1:1]",
+      "A5": "w=0 R[0>0;0>1;1>0] G[0:2;1:2]"
+    },
+    "valido": "valid"
+  },
+  "F|K|P1|act|3x2": {
+    "necesarios": "A1|A4|A5",
+    "testigos": {
+      "A1": "w=0 R[0>1] G[0:1;1:;2:]",
+      "A4": "w=0 R[0>1;1>0;2>0] G[0:1;1:0;2:0]",
+      "A5": "w=0 R[0>0;0>1;1>0;2>0] G[0:0;1:0;2:0]"
+    },
+    "valido": "valid"
+  },
+  "F|K|P1|act|3x3": {
+    "necesarios": "A1|A4|A5",
+    "testigos": {
+      "A1": "w=0 R[0>1] G[0:012;1:;2:]",
+      "A4": "w=0 R[0>1;1>0;2>0] G[0:2;1:0;2:0]",
+      "A5": "w=0 R[0>0;0>1;1>0;2>0] G[0:1;1:1;2:1]"
+    },
+    "valido": "valid"
+  },
+  "F|K|P1|pos|2x2": {
+    "necesarios": "A1",
+    "testigos": {
+      "A1": "w=0 R[0>1] G[0:01;1:]"
+    },
+    "valido": "valid"
+  },
+  "F|K|P1|pos|2x3": {
+    "necesarios": "A1",
+    "testigos": {
+      "A1": "w=0 R[0>1] G[0:012;1:]"
+    },
+    "valido": "valid"
+  },
+  "F|K|P1|pos|3x2": {
+    "necesarios": "A1",
+    "testigos": {
+      "A1": "w=0 R[0>1] G[0:1;1:;2:]"
+    },
+    "valido": "valid"
+  },
+  "F|K|P1|pos|3x3": {
+    "necesarios": "A1",
+    "testigos": {
+      "A1": "w=0 R[0>1] G[0:012;1:;2:]"
+    },
+    "valido": "valid"
+  },
+  "S|K|P1|act|2x2": {
+    "necesarios": "A5",
+    "testigos": {
+      "A5": "w=0 R[0>0;0>1;1>0] G[0:0;1:]"
+    },
+    "valido": "valid"
+  },
+  "S|K|P1|act|2x3": {
+    "necesarios": "A5",
+    "testigos": {
+      "A5": "w=0 R[0>0;0>1;1>0] G[0:1;1:]"
+    },
+    "valido": "valid"
+  },
+  "S|K|P1|act|3x2": {
+    "necesarios": "A5",
+    "testigos": {
+      "A5": "w=0 R[0>0;0>1;1>0;2>0] G[0:0;1:;2:]"
+    },
+    "valido": "valid"
+  },
+  "S|K|P1|act|3x3": {
+    "necesarios": "A5",
+    "testigos": {
+      "A5": "w=0 R[0>0;0>1;1>0;2>0] G[0:2;1:;2:]"
+    },
+    "valido": "valid"
+  },
+  "S|K|P1|pos|2x2": {
+    "necesarios": "A5",
+    "testigos": {
+      "A5": "w=0 R[0>0;0>1;1>0] G[0:0;1:]"
+    },
+    "valido": "valid"
+  },
+  "S|K|P1|pos|2x3": {
+    "necesarios": "A5",
+    "testigos": {
+      "A5": "w=0 R[0>0;0>1;1>0] G[0:2;1:]"
+    },
+    "valido": "valid"
+  },
+  "S|K|P1|pos|3x2": {
+    "necesarios": "A5",
+    "testigos": {
+      "A5": "w=0 R[0>0;0>1;1>0;2>0] G[0:1;1:;2:]"
+    },
+    "valido": "valid"
+  },
+  "S|K|P1|pos|3x3": {
+    "necesarios": "A5",
+    "testigos": {
+      "A5": "w=0 R[0>0;0>1;1>0;2>0] G[0:2;1:;2:]"
+    },
+    "valido": "valid"
+  },
+  "S|K|PG|act|2x2": {
+    "necesarios": "",
+    "testigos": {},
+    "valido": "valid"
+  },
+  "S|K|PG|act|2x3": {
+    "necesarios": "A3",
+    "testigos": {
+      "A3": "w=0 R[0>0;1>0] G[0:;1:]"
+    },
+    "valido": "valid"
+  },
+  "S|K|PG|act|3x2": {
+    "necesarios": "",
+    "testigos": {},
+    "valido": "valid"
+  },
+  "S|K|PG|act|3x3": {
+    "necesarios": "A3",
+    "testigos": {
+      "A3": "w=0 R[0>0;1>0;2>0] G[0:;1:;2:]"
+    },
+    "valido": "valid"
+  },
+  "S|K|PG|pos|2x2": {
+    "necesarios": "",
+    "testigos": {},
+    "valido": "valid"
+  },
+  "S|K|PG|pos|2x3": {
+    "necesarios": "A3",
+    "testigos": {
+      "A3": "w=0 R[0>0;1>0] G[0:;1:]"
+    },
+    "valido": "valid"
+  },
+  "S|K|PG|pos|3x2": {
+    "necesarios": "",
+    "testigos": {},
+    "valido": "valid"
+  },
+  "S|K|PG|pos|3x3": {
+    "necesarios": "A3",
+    "testigos": {
+      "A3": "w=0 R[0>0;1>0;2>0] G[0:;1:;2:]"
+    },
+    "valido": "valid"
+  },
+  "S|K|T1|act|2x2": {
+    "necesarios": "A1|A2",
+    "testigos": {
+      "A1": "w=0 R[] G[0:;1:]",
+      "A2": "w=0 R[] G[0:1;1:1]"
+    },
+    "valido": "valid"
+  },
+  "S|K|T1|act|2x3": {
+    "necesarios": "A1|A2",
+    "testigos": {
+      "A1": "w=0 R[] G[0:;1:]",
+      "A2": "w=0 R[] G[0:;1:2]"
+    },
+    "valido": "valid"
+  },
+  "S|K|T1|act|3x2": {
+    "necesarios": "A1|A2",
+    "testigos": {
+      "A1": "w=0 R[] G[0:;1:;2:]",
+      "A2": "w=0 R[] G[0:;1:1;2:]"
+    },
+    "valido": "valid"
+  },
+  "S|K|T1|act|3x3": {
+    "necesarios": "A1|A2",
+    "testigos": {
+      "A1": "w=0 R[] G[0:;1:;2:]",
+      "A2": "w=0 R[] G[0:;1:1;2:2]"
+    },
+    "valido": "valid"
+  },
+  "S|K|T1|pos|2x2": {
+    "necesarios": "A1|A2",
+    "testigos": {
+      "A1": "w=0 R[] G[0:;1:]",
+      "A2": "w=0 R[] G[0:;1:0]"
+    },
+    "valido": "valid"
+  },
+  "S|K|T1|pos|2x3": {
+    "necesarios": "A1|A2",
+    "testigos": {
+      "A1": "w=0 R[] G[0:;1:]",
+      "A2": "w=0 R[] G[0:2;1:1]"
+    },
+    "valido": "valid"
+  },
+  "S|K|T1|pos|3x2": {
+    "necesarios": "A1|A2",
+    "testigos": {
+      "A1": "w=0 R[] G[0:;1:;2:]",
+      "A2": "w=0 R[] G[0:0;1:;2:0]"
+    },
+    "valido": "valid"
+  },
+  "S|K|T1|pos|3x3": {
+    "necesarios": "A1|A2",
+    "testigos": {
+      "A1": "w=0 R[] G[0:;1:;2:]",
+      "A2": "w=0 R[] G[0:0;1:0;2:0]"
+    },
+    "valido": "valid"
+  },
+  "S|K|T2|act|2x2": {
+    "necesarios": "A1",
+    "testigos": {
+      "A1": "w=0 R[0>0] G[0:01;1:]"
+    },
+    "valido": "valid"
+  },
+  "S|K|T2|act|2x3": {
+    "necesarios": "A1",
+    "testigos": {
+      "A1": "w=0 R[0>0] G[0:012;1:]"
+    },
+    "valido": "valid"
+  },
+  "S|K|T2|act|3x2": {
+    "necesarios": "A1",
+    "testigos": {
+      "A1": "w=0 R[0>0] G[0:01;1:;2:]"
+    },
+    "valido": "valid"
+  },
+  "S|K|T2|act|3x3": {
+    "necesarios": "A1",
+    "testigos": {
+      "A1": "w=0 R[0>0] G[0:12;1:;2:]"
+    },
+    "valido": "valid"
+  },
+  "S|K|T2|pos|2x2": {
+    "necesarios": "A1",
+    "testigos": {
+      "A1": "w=0 R[0>0] G[0:01;1:]"
+    },
+    "valido": "valid"
+  },
+  "S|K|T2|pos|2x3": {
+    "necesarios": "A1",
+    "testigos": {
+      "A1": "w=0 R[0>0] G[0:012;1:]"
+    },
+    "valido": "valid"
+  },
+  "S|K|T2|pos|3x2": {
+    "necesarios": "A1",
+    "testigos": {
+      "A1": "w=0 R[0>0] G[0:01;1:;2:]"
+    },
+    "valido": "valid"
+  },
+  "S|K|T2|pos|3x3": {
+    "necesarios": "A1",
+    "testigos": {
+      "A1": "w=0 R[0>0] G[0:012;1:;2:]"
+    },
+    "valido": "valid"
+  },
+  "S|KB|C|act|2x2": {
+    "necesarios": "A1|A2|A5",
+    "testigos": {
+      "A1": "w=0 R[0>0] G[0:;1:]",
+      "A2": "w=0 R[0>0] G[0:;1:0]",
+      "A5": "w=0 R[0>0;0>1;1>0] G[0:0;1:]"
+    },
+    "valido": "valid"
+  },
+  "S|KB|C|act|2x3": {
+    "necesarios": "A1|A2|A3|A5",
+    "testigos": {
+      "A1": "w=0 R[0>0] G[0:;1:]",
+      "A2": "w=0 R[0>0] G[0:;1:2]",
+      "A3": "w=0 R[0>0;1>1] G[0:;1:1]",
+      "A5": "w=0 R[0>0;0>1;1>0] G[0:1;1:]"
+    },
+    "valido": "valid"
+  },
+  "S|KB|C|act|3x2": {
+    "necesarios": "A1|A2|A5",
+    "testigos": {
+      "A1": "w=0 R[0>0] G[0:;1:;2:]",
+      "A2": "w=0 R[0>0] G[0:;1:0;2:]",
+      "A5": "w=0 R[0>0;0>1;0>2;1>0;2>0] G[0:0;1:;2:]"
+    },
+    "valido": "valid"
+  },
+  "S|KB|C|act|3x3": {
+    "necesarios": "A1|A2|A3|A5",
+    "testigos": {
+      "A1": "w=0 R[0>0] G[0:;1:;2:]",
+      "A2": "w=0 R[0>0] G[0:;1:1;2:0]",
+      "A3": "w=0 R[0>0;1>1;2>2] G[0:;1:0;2:0]",
+      "A5": "w=0 R[0>0;0>1;0>2;1>0;2>0] G[0:1;1:;2:]"
+    },
+    "valido": "valid"
+  },
+  "S|KB|C|pos|2x2": {
+    "necesarios": "A1|A2|A5",
+    "testigos": {
+      "A1": "w=0 R[0>0] G[0:;1:]",
+      "A2": "w=0 R[0>0] G[0:;1:0]",
+      "A5": "w=0 R[0>0;0>1;1>0] G[0:0;1:]"
+    },
+    "valido": "valid"
+  },
+  "S|KB|C|pos|2x3": {
+    "necesarios": "A1|A2|A3|A5",
+    "testigos": {
+      "A1": "w=0 R[0>0] G[0:;1:]",
+      "A2": "w=0 R[0>0] G[0:;1:1]",
+      "A3": "w=0 R[0>0;1>1] G[0:;1:0]",
+      "A5": "w=0 R[0>0;0>1;1>0] G[0:2;1:]"
+    },
+    "valido": "valid"
+  },
+  "S|KB|C|pos|3x2": {
+    "necesarios": "A1|A2|A5",
+    "testigos": {
+      "A1": "w=0 R[0>0] G[0:;1:;2:]",
+      "A2": "w=0 R[0>0] G[0:;1:0;2:0]",
+      "A5": "w=0 R[0>0;0>1;0>2;1>0;2>0] G[0:0;1:;2:]"
+    },
+    "valido": "valid"
+  },
+  "S|KB|C|pos|3x3": {
+    "necesarios": "A1|A2|A3|A5",
+    "testigos": {
+      "A1": "w=0 R[0>0] G[0:;1:;2:]",
+      "A2": "w=0 R[0>0] G[0:;1:1;2:]",
+      "A3": "w=0 R[0>0;1>1;2>2] G[0:;1:0;2:0]",
+      "A5": "w=0 R[0>0;0>1;0>2;1>0;2>0] G[0:0;1:;2:]"
+    },
+    "valido": "valid"
+  },
+  "S|KB|MC|act|2x2": {
+    "necesarios": "A1|A2|A5",
+    "testigos": {
+      "A1": "w=0 R[0>1;1>0] G[0:;1:]",
+      "A2": "w=0 R[0>1;1>0] G[0:;1:]",
+      "A5": "w=0 R[0>0;0>1;1>0] G[0:0;1:]"
+    },
+    "valido": "valid"
+  },
+  "S|KB|MC|act|2x3": {
+    "necesarios": "A1|A2|A5",
+    "testigos": {
+      "A1": "w=0 R[0>1;1>0] G[0:;1:]",
+      "A2": "w=0 R[0>1;1>0] G[0:;1:]",
+      "A5": "w=0 R[0>0;0>1;1>0] G[0:1;1:]"
+    },
+    "valido": "valid"
+  },
+  "S|KB|MC|act|3x2": {
+    "necesarios": "A1|A2|A5",
+    "testigos": {
+      "A1": "w=0 R[0>1;1>0] G[0:;1:;2:]",
+      "A2": "w=0 R[0>1;1>0] G[0:;1:;2:]",
+      "A5": "w=0 R[0>0;0>1;0>2;1>0;2>0] G[0:1;1:;2:]"
+    },
+    "valido": "valid"
+  },
+  "S|KB|MC|act|3x3": {
+    "necesarios": "A1|A2|A5",
+    "testigos": {
+      "A1": "w=0 R[0>1;1>0] G[0:;1:;2:]",
+      "A2": "w=0 R[0>1;1>0] G[0:;1:;2:]",
+      "A5": "w=0 R[0>0;0>1;0>2;1>0;2>0] G[0:2;1:;2:]"
+    },
+    "valido": "valid"
+  },
+  "S|KB|MC|pos|2x2": {
+    "necesarios": "A1|A2|A5",
+    "testigos": {
+      "A1": "w=0 R[0>1;1>0] G[0:;1:]",
+      "A2": "w=0 R[0>1;1>0] G[0:;1:]",
+      "A5": "w=0 R[0>0;0>1;1>0] G[0:1;1:]"
+    },
+    "valido": "valid"
+  },
+  "S|KB|MC|pos|2x3": {
+    "necesarios": "A1|A2|A5",
+    "testigos": {
+      "A1": "w=0 R[0>1;1>0] G[0:;1:]",
+      "A2": "w=0 R[0>1;1>0] G[0:;1:]",
+      "A5": "w=0 R[0>0;0>1;1>0] G[0:1;1:]"
+    },
+    "valido": "valid"
+  },
+  "S|KB|MC|pos|3x2": {
+    "necesarios": "A1|A2|A5",
+    "testigos": {
+      "A1": "w=0 R[0>1;1>0] G[0:;1:;2:]",
+      "A2": "w=0 R[0>1;1>0] G[0:;1:;2:1]",
+      "A5": "w=0 R[0>0;0>1;0>2;1>0;2>0] G[0:1;1:;2:]"
+    },
+    "valido": "valid"
+  },
+  "S|KB|MC|pos|3x3": {
+    "necesarios": "A1|A2|A5",
+    "testigos": {
+      "A1": "w=0 R[0>1;1>0] G[0:;1:;2:]",
+      "A2": "w=0 R[0>1;1>0] G[0:;1:;2:]",
+      "A5": "w=0 R[0>0;0>1;0>2;1>0;2>0] G[0:1;1:;2:]"
+    },
+    "valido": "valid"
+  },
+  "S|KB|P1|act|2x2": {
+    "necesarios": "A5",
+    "testigos": {
+      "A5": "w=0 R[0>0;0>1;1>0] G[0:1;1:]"
+    },
+    "valido": "valid"
+  },
+  "S|KB|P1|act|2x3": {
+    "necesarios": "A5",
+    "testigos": {
+      "A5": "w=0 R[0>0;0>1;1>0] G[0:2;1:]"
+    },
+    "valido": "valid"
+  },
+  "S|KB|P1|act|3x2": {
+    "necesarios": "A5",
+    "testigos": {
+      "A5": "w=0 R[0>0;0>1;0>2;1>0;2>0] G[0:1;1:;2:]"
+    },
+    "valido": "valid"
+  },
+  "S|KB|P1|act|3x3": {
+    "necesarios": "A5",
+    "testigos": {
+      "A5": "w=0 R[0>0;0>1;0>2;1>0;2>0] G[0:1;1:;2:]"
+    },
+    "valido": "valid"
+  },
+  "S|KB|P1|pos|2x2": {
+    "necesarios": "A5",
+    "testigos": {
+      "A5": "w=0 R[0>0;0>1;1>0] G[0:0;1:]"
+    },
+    "valido": "valid"
+  },
+  "S|KB|P1|pos|2x3": {
+    "necesarios": "A5",
+    "testigos": {
+      "A5": "w=0 R[0>0;0>1;1>0] G[0:0;1:]"
+    },
+    "valido": "valid"
+  },
+  "S|KB|P1|pos|3x2": {
+    "necesarios": "A5",
+    "testigos": {
+      "A5": "w=0 R[0>0;0>1;0>2;1>0;2>0] G[0:0;1:;2:]"
+    },
+    "valido": "valid"
+  },
+  "S|KB|P1|pos|3x3": {
+    "necesarios": "A5",
+    "testigos": {
+      "A5": "w=0 R[0>0;0>1;0>2;1>0;2>0] G[0:2;1:;2:]"
+    },
+    "valido": "valid"
+  },
+  "S|KT|P1|act|2x2": {
+    "necesarios": "A5",
+    "testigos": {
+      "A5": "w=0 R[0>0;0>1;1>0;1>1] G[0:0;1:]"
+    },
+    "valido": "valid"
+  },
+  "S|KT|P1|act|2x3": {
+    "necesarios": "A5",
+    "testigos": {
+      "A5": "w=0 R[0>0;0>1;1>0;1>1] G[0:1;1:]"
+    },
+    "valido": "valid"
+  },
+  "S|KT|P1|act|3x2": {
+    "necesarios": "A5",
+    "testigos": {
+      "A5": "w=0 R[0>0;0>1;1>0;1>1;2>2] G[0:0;1:;2:0]"
+    },
+    "valido": "valid"
+  },
+  "S|KT|P1|act|3x3": {
+    "necesarios": "A5",
+    "testigos": {
+      "A5": "w=0 R[0>0;0>1;1>0;1>1;2>2] G[0:1;1:;2:1]"
+    },
+    "valido": "valid"
+  },
+  "S|KT|P1|pos|2x2": {
+    "necesarios": "A5",
+    "testigos": {
+      "A5": "w=0 R[0>0;0>1;1>0;1>1] G[0:1;1:]"
+    },
+    "valido": "valid"
+  },
+  "S|KT|P1|pos|2x3": {
+    "necesarios": "A5",
+    "testigos": {
+      "A5": "w=0 R[0>0;0>1;1>0;1>1] G[0:1;1:]"
+    },
+    "valido": "valid"
+  },
+  "S|KT|P1|pos|3x2": {
+    "necesarios": "A5",
+    "testigos": {
+      "A5": "w=0 R[0>0;0>1;1>0;1>1;2>2] G[0:1;1:;2:0]"
+    },
+    "valido": "valid"
+  },
+  "S|KT|P1|pos|3x3": {
+    "necesarios": "A5",
+    "testigos": {
+      "A5": "w=0 R[0>0;0>1;1>0;1>1;2>2] G[0:1;1:;2:0]"
+    },
+    "valido": "valid"
+  },
+  "S|S5|C|act|2x2": {
+    "necesarios": "A1|A2|A5",
+    "testigos": {
+      "A1": "w=0 R[0>0;0>1;1>0;1>1] G[0:;1:]",
+      "A2": "w=0 R[0>0;0>1;1>0;1>1] G[0:;1:]",
+      "A5": "w=0 R[0>0;0>1;1>0;1>1] G[0:0;1:]"
+    },
+    "valido": "valid"
+  },
+  "S|S5|C|act|2x3": {
+    "necesarios": "A1|A2|A3|A5",
+    "testigos": {
+      "A1": "w=0 R[0>0;0>1;1>0;1>1] G[0:;1:]",
+      "A2": "w=0 R[0>0;0>1;1>0;1>1] G[0:;1:]",
+      "A3": "w=0 R[0>0;1>1] G[0:;1:2]",
+      "A5": "w=0 R[0>0;0>1;1>0;1>1] G[0:0;1:]"
+    },
+    "valido": "valid"
+  },
+  "S|S5|C|act|3x2": {
+    "necesarios": "A1|A2|A5",
+    "testigos": {
+      "A1": "w=0 R[0>0;0>1;0>2;1>0;1>1;1>2;2>0;2>1;2>2] G[0:;1:;2:]",
+      "A2": "w=0 R[0>0;0>1;0>2;1>0;1>1;1>2;2>0;2>1;2>2] G[0:;1:;2:]",
+      "A5": "w=0 R[0>0;0>1;0>2;1>0;1>1;1>2;2>0;2>1;2>2] G[0:;1:1;2:]"
+    },
+    "valido": "valid"
+  },
+  "S|S5|C|act|3x3": {
+    "necesarios": "A1|A2|A3|A5",
+    "testigos": {
+      "A1": "w=0 R[0>0;0>1;0>2;1>0;1>1;1>2;2>0;2>1;2>2] G[0:;1:;2:]",
+      "A2": "w=0 R[0>0;0>1;0>2;1>0;1>1;1>2;2>0;2>1;2>2] G[0:;1:;2:]",
+      "A3": "w=0 R[0>0;1>1;2>2] G[0:;1:2;2:2]",
+      "A5": "w=0 R[0>0;0>1;0>2;1>0;1>1;1>2;2>0;2>1;2>2] G[0:2;1:;2:]"
+    },
+    "valido": "valid"
+  },
+  "S|S5|C|pos|2x2": {
+    "necesarios": "A1|A2|A5",
+    "testigos": {
+      "A1": "w=0 R[0>0;0>1;1>0;1>1] G[0:;1:]",
+      "A2": "w=0 R[0>0;0>1;1>0;1>1] G[0:;1:]",
+      "A5": "w=0 R[0>0;0>1;1>0;1>1] G[0:0;1:]"
+    },
+    "valido": "valid"
+  },
+  "S|S5|C|pos|2x3": {
+    "necesarios": "A1|A2|A3|A5",
+    "testigos": {
+      "A1": "w=0 R[0>0;0>1;1>0;1>1] G[0:;1:]",
+      "A2": "w=0 R[0>0;0>1;1>0;1>1] G[0:;1:]",
+      "A3": "w=0 R[0>0;1>1] G[0:;1:0]",
+      "A5": "w=0 R[0>0;0>1;1>0;1>1] G[0:;1:0]"
+    },
+    "valido": "valid"
+  },
+  "S|S5|C|pos|3x2": {
+    "necesarios": "A1|A2|A5",
+    "testigos": {
+      "A1": "w=0 R[0>0;0>1;0>2;1>0;1>1;1>2;2>0;2>1;2>2] G[0:;1:;2:]",
+      "A2": "w=0 R[0>0;0>1;0>2;1>0;1>1;1>2;2>0;2>1;2>2] G[0:;1:;2:]",
+      "A5": "w=0 R[0>0;0>1;0>2;1>0;1>1;1>2;2>0;2>1;2>2] G[0:1;1:;2:]"
+    },
+    "valido": "valid"
+  },
+  "S|S5|C|pos|3x3": {
+    "necesarios": "A1|A2|A3|A5",
+    "testigos": {
+      "A1": "w=0 R[0>0;0>1;0>2;1>0;1>1;1>2;2>0;2>1;2>2] G[0:;1:;2:]",
+      "A2": "w=0 R[0>0;0>1;0>2;1>0;1>1;1>2;2>0;2>1;2>2] G[0:;1:;2:]",
+      "A3": "w=0 R[0>0;1>1;2>2] G[0:;1:0;2:0]",
+      "A5": "w=0 R[0>0;0>1;0>2;1>0;1>1;1>2;2>0;2>1;2>2] G[0:1;1:;2:]"
+    },
+    "valido": "valid"
+  },
+  "S|S5|MC|act|2x2": {
+    "necesarios": "A1|A2|A5",
+    "testigos": {
+      "A1": "w=0 R[0>0;0>1;1>0;1>1] G[0:;1:]",
+      "A2": "w=0 R[0>0;0>1;1>0;1>1] G[0:;1:]",
+      "A5": "w=0 R[0>0;0>1;1>0;1>1] G[0:0;1:]"
+    },
+    "valido": "valid"
+  },
+  "S|S5|MC|act|2x3": {
+    "necesarios": "A1|A2|A5",
+    "testigos": {
+      "A1": "w=0 R[0>0;0>1;1>0;1>1] G[0:;1:]",
+      "A2": "w=0 R[0>0;0>1;1>0;1>1] G[0:;1:]",
+      "A5": "w=0 R[0>0;0>1;1>0;1>1] G[0:0;1:]"
+    },
+    "valido": "valid"
+  },
+  "S|S5|MC|act|3x2": {
+    "necesarios": "A1|A2|A5",
+    "testigos": {
+      "A1": "w=0 R[0>0;0>1;0>2;1>0;1>1;1>2;2>0;2>1;2>2] G[0:;1:;2:]",
+      "A2": "w=0 R[0>0;0>1;0>2;1>0;1>1;1>2;2>0;2>1;2>2] G[0:;1:;2:]",
+      "A5": "w=0 R[0>0;0>1;0>2;1>0;1>1;1>2;2>0;2>1;2>2] G[0:;1:1;2:]"
+    },
+    "valido": "valid"
+  },
+  "S|S5|MC|act|3x3": {
+    "necesarios": "A1|A2|A5",
+    "testigos": {
+      "A1": "w=0 R[0>0;0>1;0>2;1>0;1>1;1>2;2>0;2>1;2>2] G[0:;1:;2:]",
+      "A2": "w=0 R[0>0;0>1;0>2;1>0;1>1;1>2;2>0;2>1;2>2] G[0:;1:;2:]",
+      "A5": "w=0 R[0>0;0>1;0>2;1>0;1>1;1>2;2>0;2>1;2>2] G[0:;1:1;2:]"
+    },
+    "valido": "valid"
+  },
+  "S|S5|MC|pos|2x2": {
+    "necesarios": "A1|A2|A5",
+    "testigos": {
+      "A1": "w=0 R[0>0;0>1;1>0;1>1] G[0:;1:]",
+      "A2": "w=0 R[0>0;0>1;1>0;1>1] G[0:;1:]",
+      "A5": "w=0 R[0>0;0>1;1>0;1>1] G[0:0;1:]"
+    },
+    "valido": "valid"
+  },
+  "S|S5|MC|pos|2x3": {
+    "necesarios": "A1|A2|A5",
+    "testigos": {
+      "A1": "w=0 R[0>0;0>1;1>0;1>1] G[0:;1:]",
+      "A2": "w=0 R[0>0;0>1;1>0;1>1] G[0:;1:]",
+      "A5": "w=0 R[0>0;0>1;1>0;1>1] G[0:2;1:]"
+    },
+    "valido": "valid"
+  },
+  "S|S5|MC|pos|3x2": {
+    "necesarios": "A1|A2|A5",
+    "testigos": {
+      "A1": "w=0 R[0>0;0>1;0>2;1>0;1>1;1>2;2>0;2>1;2>2] G[0:;1:;2:]",
+      "A2": "w=0 R[0>0;0>1;0>2;1>0;1>1;1>2;2>0;2>1;2>2] G[0:;1:;2:]",
+      "A5": "w=0 R[0>0;0>1;0>2;1>0;1>1;1>2;2>0;2>1;2>2] G[0:0;1:;2:]"
+    },
+    "valido": "valid"
+  },
+  "S|S5|MC|pos|3x3": {
+    "necesarios": "A1|A2|A5",
+    "testigos": {
+      "A1": "w=0 R[0>0;0>1;0>2;1>0;1>1;1>2;2>0;2>1;2>2] G[0:;1:;2:]",
+      "A2": "w=0 R[0>0;0>1;0>2;1>0;1>1;1>2;2>0;2>1;2>2] G[0:;1:;2:]",
+      "A5": "w=0 R[0>0;0>1;0>2;1>0;1>1;1>2;2>0;2>1;2>2] G[0:0;1:;2:]"
+    },
+    "valido": "valid"
+  }
+}

@@ -1,0 +1,5 @@
+exp,titulo,estado,dispositivo,tiempo_real_s,tiempo_estimado_s,vram_pico_gb,error
+E06,Postulados necesarios por ablacion y nucleos insatisfacibles,CIERRA,cpu,4799.463,,,
+E09,Censo exhaustivo de marcos en GPU con el criterio estructural de S,CIERRA,cpu,150.512,,,
+E10,"Codificador SMT contra la semantica literal, por mundo y por axioma retirado",NO_CIERRA,cpu,2702.275,,,
+E11,Espejo de clausura en Anderson: positividad vacia y desglose por axiomas,CIERRA,cpu,25.961,,,

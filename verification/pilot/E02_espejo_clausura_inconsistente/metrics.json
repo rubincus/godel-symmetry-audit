@@ -1,0 +1,63 @@
+{
+  "exp": "E02_espejo_clausura_inconsistente",
+  "device": "cpu",
+  "threads": 16,
+  "mode": "pilot",
+  "seed": 20261213,
+  "estado": "CIERRA",
+  "metricas": {
+    "n_tareas": 150,
+    "modelos_espejo_a": 0,
+    "nucleos_malos": 0,
+    "m_max": 4
+  },
+  "checks": [
+    {
+      "claim_id": "T1",
+      "descripcion": "modelos finitos de {A1, A2, A2*} (se espera 0)",
+      "valor": 0.0,
+      "op": "<=",
+      "tolerancia": 0,
+      "tipo": "contraejemplo",
+      "cumple": true
+    },
+    {
+      "claim_id": "T1",
+      "descripcion": "nucleos insatisfacibles que usan algo fuera de {A1, A2, A2*} (A3 ademas en Anderson) (se espera 0)",
+      "valor": 0.0,
+      "op": "<=",
+      "tolerancia": 0,
+      "tipo": "contraejemplo",
+      "cumple": true
+    },
+    {
+      "claim_id": "L2",
+      "descripcion": "desviacion del conteo de familias maximales intersecantes frente a OEIS A007363",
+      "valor": 0.0,
+      "op": "<=",
+      "tolerancia": 0,
+      "tipo": "ejemplo",
+      "cumple": true
+    },
+    {
+      "claim_id": "T1",
+      "descripcion": "familias con positividad y negatividad cerradas hacia arriba (se espera 0)",
+      "valor": 0.0,
+      "op": "<=",
+      "tolerancia": 0,
+      "tipo": "contraejemplo",
+      "cumple": true
+    }
+  ],
+  "meta": {
+    "id": "E02",
+    "titulo": "Inconsistencia del espejo de clausura {A1, A2, A2*}",
+    "claims": [
+      "T1",
+      "L2"
+    ],
+    "tipo": "contraejemplo",
+    "prefiere": "cpu"
+  },
+  "tiempo_s": 0.571
+}

@@ -1,0 +1,2 @@
+[E11_espejo_a_anderson] check V4: combinaciones sin modelo de {A1a, A2, A2*} (positividad vacia; se espera 0) -> 0 <= 0 : CUMPLE
+[E11_espejo_a_anderson] check V4: combinaciones con modelo de {A1a, A2, A2*} mas A3, mas A5 o mas todo A (se espera 0) -> 0 <= 0 : CUMPLE

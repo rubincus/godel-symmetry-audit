@@ -1,0 +1,66 @@
+{
+  "exp": "E03_lemas_reduccion",
+  "device": "cpu",
+  "threads": 16,
+  "mode": "full",
+  "seed": 20261213,
+  "estado": "CIERRA",
+  "metricas": {
+    "L1_marcos": 244,
+    "L1_pares": 165129,
+    "ess_S": 188240,
+    "ess_A": 94120,
+    "ne_casos": 6408
+  },
+  "checks": [
+    {
+      "claim_id": "L1",
+      "descripcion": "marcos con un modelo de {A1,A2} que viola la localidad de P (se espera 0)",
+      "valor": 0.0,
+      "op": "<=",
+      "tolerancia": 0,
+      "tipo": "ejemplo",
+      "cumple": true
+    },
+    {
+      "claim_id": "L3",
+      "descripcion": "discrepancias forma cerrada vs definicion de esencia (S, G0) en 188240 casos",
+      "valor": 0.0,
+      "op": "<=",
+      "tolerancia": 0,
+      "tipo": "ejemplo",
+      "cumple": true
+    },
+    {
+      "claim_id": "L4",
+      "descripcion": "discrepancias forma cerrada vs definicion de esencia (Anderson) en 94120 casos",
+      "valor": 0.0,
+      "op": "<=",
+      "tolerancia": 0,
+      "tipo": "ejemplo",
+      "cumple": true
+    },
+    {
+      "claim_id": "L5",
+      "descripcion": "discrepancias de la forma cerrada de NE (S: R(w) en {w}; G0: R(w) vacio; A: siempre)",
+      "valor": 0.0,
+      "op": "<=",
+      "tolerancia": 0,
+      "tipo": "ejemplo",
+      "cumple": true
+    }
+  ],
+  "meta": {
+    "id": "E03",
+    "titulo": "Lemas de reduccion: localidad de P, forma cerrada de esencia y de NE",
+    "claims": [
+      "L1",
+      "L3",
+      "L4",
+      "L5"
+    ],
+    "tipo": "ejemplo",
+    "prefiere": "cpu"
+  },
+  "tiempo_s": 39.468
+}

@@ -1,0 +1,9 @@
+[E06_postulados_consumidos] check T7: P1 valido en S/K (1 = si) -> 1 >= 1 : CUMPLE
+[E06_postulados_consumidos] check T7: A5 es necesario para P1 en S/K (1 = si) -> 1 >= 1 : CUMPLE
+[E06_postulados_consumidos] check T8: MC valido en S/KB (1 = si) -> 1 >= 1 : CUMPLE
+[E06_postulados_consumidos] check T8: postulados necesarios para el colapso contenidos en {A1, A2, A5} (1 = si) -> 1 >= 1 : CUMPLE
+[E06_postulados_consumidos] check T8: A5 necesario para el colapso (1 = si) -> 1 >= 1 : CUMPLE
+[E06_postulados_consumidos] check T9: postulados necesarios para T1 contenidos en {A1, A2} (1 = si) -> 1 >= 1 : CUMPLE
+[E06_postulados_consumidos] check V1: z3 halla un contramodelo de C en A sin A2 sobre R = identidad, tamano (2,2) (1 = si) -> 1 >= 1 : CUMPLE
+[E06_postulados_consumidos] check V1: el modelo P_0 = P_1 = {f : f_1(a)} cumple A1a, A3, A4a, A4b, A5, viola A2 y falsa C en 0 (1 = si) -> 1 >= 1 : CUMPLE
+[E06_postulados_consumidos] check V1: A2 individualmente necesario para C en A/KB posibilista (1 = si) -> 1 >= 1 : CUMPLE

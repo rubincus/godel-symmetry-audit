@@ -1,0 +1,4 @@
+[E09_censo_marcos_gpu] check T13: marcos etiquetados donde el criterio estructural y z3 discrepan (se espera 0) -> 0 <= 0 : CUMPLE
+[E09_censo_marcos_gpu] check M4: marcos evaluados por segundo en el censo (se espera >= 1e5 en GPU, >= 1e4 en CPU) -> 1.15432e+06 >= 10000.0 : CUMPLE
+[E09_censo_marcos_gpu] check M4: diferencia entre el censo exhaustivo y la recurrencia por bloques (se espera 0) -> 0 <= 0 : CUMPLE
+[E09_censo_marcos_gpu] check M4: desviacion de MC = 1 y C = 1 en mundos de marcos simetricos que admiten S -> 0 <= 1e-12 : CUMPLE

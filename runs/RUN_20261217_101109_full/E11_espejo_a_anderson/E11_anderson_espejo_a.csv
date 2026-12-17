@@ -1,0 +1,281 @@
+teoria,quant,cls,nw,ni,con_modelo
+A completo + A2*,act,K,1,1,False
+A completo + A2*,act,K,1,2,False
+A completo + A2*,act,K,2,1,False
+A completo + A2*,act,K,2,2,False
+A completo + A2*,act,K,2,3,False
+A completo + A2*,act,K,3,1,False
+A completo + A2*,act,K,3,2,False
+A completo + A2*,act,KB,1,1,False
+A completo + A2*,act,KB,1,2,False
+A completo + A2*,act,KB,2,1,False
+A completo + A2*,act,KB,2,2,False
+A completo + A2*,act,KB,2,3,False
+A completo + A2*,act,KB,3,1,False
+A completo + A2*,act,KB,3,2,False
+A completo + A2*,act,KT,1,1,False
+A completo + A2*,act,KT,1,2,False
+A completo + A2*,act,KT,2,1,False
+A completo + A2*,act,KT,2,2,False
+A completo + A2*,act,KT,2,3,False
+A completo + A2*,act,KT,3,1,False
+A completo + A2*,act,KT,3,2,False
+A completo + A2*,act,S4,1,1,False
+A completo + A2*,act,S4,1,2,False
+A completo + A2*,act,S4,2,1,False
+A completo + A2*,act,S4,2,2,False
+A completo + A2*,act,S4,2,3,False
+A completo + A2*,act,S4,3,1,False
+A completo + A2*,act,S4,3,2,False
+A completo + A2*,act,S5,1,1,False
+A completo + A2*,act,S5,1,2,False
+A completo + A2*,act,S5,2,1,False
+A completo + A2*,act,S5,2,2,False
+A completo + A2*,act,S5,2,3,False
+A completo + A2*,act,S5,3,1,False
+A completo + A2*,act,S5,3,2,False
+A completo + A2*,pos,K,1,1,False
+A completo + A2*,pos,K,1,2,False
+A completo + A2*,pos,K,2,1,False
+A completo + A2*,pos,K,2,2,False
+A completo + A2*,pos,K,2,3,False
+A completo + A2*,pos,K,3,1,False
+A completo + A2*,pos,K,3,2,False
+A completo + A2*,pos,KB,1,1,False
+A completo + A2*,pos,KB,1,2,False
+A completo + A2*,pos,KB,2,1,False
+A completo + A2*,pos,KB,2,2,False
+A completo + A2*,pos,KB,2,3,False
+A completo + A2*,pos,KB,3,1,False
+A completo + A2*,pos,KB,3,2,False
+A completo + A2*,pos,KT,1,1,False
+A completo + A2*,pos,KT,1,2,False
+A completo + A2*,pos,KT,2,1,False
+A completo + A2*,pos,KT,2,2,False
+A completo + A2*,pos,KT,2,3,False
+A completo + A2*,pos,KT,3,1,False
+A completo + A2*,pos,KT,3,2,False
+A completo + A2*,pos,S4,1,1,False
+A completo + A2*,pos,S4,1,2,False
+A completo + A2*,pos,S4,2,1,False
+A completo + A2*,pos,S4,2,2,False
+A completo + A2*,pos,S4,2,3,False
+A completo + A2*,pos,S4,3,1,False
+A completo + A2*,pos,S4,3,2,False
+A completo + A2*,pos,S5,1,1,False
+A completo + A2*,pos,S5,1,2,False
+A completo + A2*,pos,S5,2,1,False
+A completo + A2*,pos,S5,2,2,False
+A completo + A2*,pos,S5,2,3,False
+A completo + A2*,pos,S5,3,1,False
+A completo + A2*,pos,S5,3,2,False
+"A1a,A2,A2*",act,K,1,1,True
+"A1a,A2,A2*",act,K,1,2,True
+"A1a,A2,A2*",act,K,2,1,True
+"A1a,A2,A2*",act,K,2,2,True
+"A1a,A2,A2*",act,K,2,3,True
+"A1a,A2,A2*",act,K,3,1,True
+"A1a,A2,A2*",act,K,3,2,True
+"A1a,A2,A2*",act,KB,1,1,True
+"A1a,A2,A2*",act,KB,1,2,True
+"A1a,A2,A2*",act,KB,2,1,True
+"A1a,A2,A2*",act,KB,2,2,True
+"A1a,A2,A2*",act,KB,2,3,True
+"A1a,A2,A2*",act,KB,3,1,True
+"A1a,A2,A2*",act,KB,3,2,True
+"A1a,A2,A2*",act,KT,1,1,True
+"A1a,A2,A2*",act,KT,1,2,True
+"A1a,A2,A2*",act,KT,2,1,True
+"A1a,A2,A2*",act,KT,2,2,True
+"A1a,A2,A2*",act,KT,2,3,True
+"A1a,A2,A2*",act,KT,3,1,True
+"A1a,A2,A2*",act,KT,3,2,True
+"A1a,A2,A2*",act,S4,1,1,True
+"A1a,A2,A2*",act,S4,1,2,True
+"A1a,A2,A2*",act,S4,2,1,True
+"A1a,A2,A2*",act,S4,2,2,True
+"A1a,A2,A2*",act,S4,2,3,True
+"A1a,A2,A2*",act,S4,3,1,True
+"A1a,A2,A2*",act,S4,3,2,True
+"A1a,A2,A2*",act,S5,1,1,True
+"A1a,A2,A2*",act,S5,1,2,True
+"A1a,A2,A2*",act,S5,2,1,True
+"A1a,A2,A2*",act,S5,2,2,True
+"A1a,A2,A2*",act,S5,2,3,True
+"A1a,A2,A2*",act,S5,3,1,True
+"A1a,A2,A2*",act,S5,3,2,True
+"A1a,A2,A2*",pos,K,1,1,True
+"A1a,A2,A2*",pos,K,1,2,True
+"A1a,A2,A2*",pos,K,2,1,True
+"A1a,A2,A2*",pos,K,2,2,True
+"A1a,A2,A2*",pos,K,2,3,True
+"A1a,A2,A2*",pos,K,3,1,True
+"A1a,A2,A2*",pos,K,3,2,True
+"A1a,A2,A2*",pos,KB,1,1,True
+"A1a,A2,A2*",pos,KB,1,2,True
+"A1a,A2,A2*",pos,KB,2,1,True
+"A1a,A2,A2*",pos,KB,2,2,True
+"A1a,A2,A2*",pos,KB,2,3,True
+"A1a,A2,A2*",pos,KB,3,1,True
+"A1a,A2,A2*",pos,KB,3,2,True
+"A1a,A2,A2*",pos,KT,1,1,True
+"A1a,A2,A2*",pos,KT,1,2,True
+"A1a,A2,A2*",pos,KT,2,1,True
+"A1a,A2,A2*",pos,KT,2,2,True
+"A1a,A2,A2*",pos,KT,2,3,True
+"A1a,A2,A2*",pos,KT,3,1,True
+"A1a,A2,A2*",pos,KT,3,2,True
+"A1a,A2,A2*",pos,S4,1,1,True
+"A1a,A2,A2*",pos,S4,1,2,True
+"A1a,A2,A2*",pos,S4,2,1,True
+"A1a,A2,A2*",pos,S4,2,2,True
+"A1a,A2,A2*",pos,S4,2,3,True
+"A1a,A2,A2*",pos,S4,3,1,True
+"A1a,A2,A2*",pos,S4,3,2,True
+"A1a,A2,A2*",pos,S5,1,1,True
+"A1a,A2,A2*",pos,S5,1,2,True
+"A1a,A2,A2*",pos,S5,2,1,True
+"A1a,A2,A2*",pos,S5,2,2,True
+"A1a,A2,A2*",pos,S5,2,3,True
+"A1a,A2,A2*",pos,S5,3,1,True
+"A1a,A2,A2*",pos,S5,3,2,True
+"A1a,A2,A2*,A3",act,K,1,1,False
+"A1a,A2,A2*,A3",act,K,1,2,False
+"A1a,A2,A2*,A3",act,K,2,1,False
+"A1a,A2,A2*,A3",act,K,2,2,False
+"A1a,A2,A2*,A3",act,K,2,3,False
+"A1a,A2,A2*,A3",act,K,3,1,False
+"A1a,A2,A2*,A3",act,K,3,2,False
+"A1a,A2,A2*,A3",act,KB,1,1,False
+"A1a,A2,A2*,A3",act,KB,1,2,False
+"A1a,A2,A2*,A3",act,KB,2,1,False
+"A1a,A2,A2*,A3",act,KB,2,2,False
+"A1a,A2,A2*,A3",act,KB,2,3,False
+"A1a,A2,A2*,A3",act,KB,3,1,False
+"A1a,A2,A2*,A3",act,KB,3,2,False
+"A1a,A2,A2*,A3",act,KT,1,1,False
+"A1a,A2,A2*,A3",act,KT,1,2,False
+"A1a,A2,A2*,A3",act,KT,2,1,False
+"A1a,A2,A2*,A3",act,KT,2,2,False
+"A1a,A2,A2*,A3",act,KT,2,3,False
+"A1a,A2,A2*,A3",act,KT,3,1,False
+"A1a,A2,A2*,A3",act,KT,3,2,False
+"A1a,A2,A2*,A3",act,S4,1,1,False
+"A1a,A2,A2*,A3",act,S4,1,2,False
+"A1a,A2,A2*,A3",act,S4,2,1,False
+"A1a,A2,A2*,A3",act,S4,2,2,False
+"A1a,A2,A2*,A3",act,S4,2,3,False
+"A1a,A2,A2*,A3",act,S4,3,1,False
+"A1a,A2,A2*,A3",act,S4,3,2,False
+"A1a,A2,A2*,A3",act,S5,1,1,False
+"A1a,A2,A2*,A3",act,S5,1,2,False
+"A1a,A2,A2*,A3",act,S5,2,1,False
+"A1a,A2,A2*,A3",act,S5,2,2,False
+"A1a,A2,A2*,A3",act,S5,2,3,False
+"A1a,A2,A2*,A3",act,S5,3,1,False
+"A1a,A2,A2*,A3",act,S5,3,2,False
+"A1a,A2,A2*,A3",pos,K,1,1,False
+"A1a,A2,A2*,A3",pos,K,1,2,False
+"A1a,A2,A2*,A3",pos,K,2,1,False
+"A1a,A2,A2*,A3",pos,K,2,2,False
+"A1a,A2,A2*,A3",pos,K,2,3,False
+"A1a,A2,A2*,A3",pos,K,3,1,False
+"A1a,A2,A2*,A3",pos,K,3,2,False
+"A1a,A2,A2*,A3",pos,KB,1,1,False
+"A1a,A2,A2*,A3",pos,KB,1,2,False
+"A1a,A2,A2*,A3",pos,KB,2,1,False
+"A1a,A2,A2*,A3",pos,KB,2,2,False
+"A1a,A2,A2*,A3",pos,KB,2,3,False
+"A1a,A2,A2*,A3",pos,KB,3,1,False
+"A1a,A2,A2*,A3",pos,KB,3,2,False
+"A1a,A2,A2*,A3",pos,KT,1,1,False
+"A1a,A2,A2*,A3",pos,KT,1,2,False
+"A1a,A2,A2*,A3",pos,KT,2,1,False
+"A1a,A2,A2*,A3",pos,KT,2,2,False
+"A1a,A2,A2*,A3",pos,KT,2,3,False
+"A1a,A2,A2*,A3",pos,KT,3,1,False
+"A1a,A2,A2*,A3",pos,KT,3,2,False
+"A1a,A2,A2*,A3",pos,S4,1,1,False
+"A1a,A2,A2*,A3",pos,S4,1,2,False
+"A1a,A2,A2*,A3",pos,S4,2,1,False
+"A1a,A2,A2*,A3",pos,S4,2,2,False
+"A1a,A2,A2*,A3",pos,S4,2,3,False
+"A1a,A2,A2*,A3",pos,S4,3,1,False
+"A1a,A2,A2*,A3",pos,S4,3,2,False
+"A1a,A2,A2*,A3",pos,S5,1,1,False
+"A1a,A2,A2*,A3",pos,S5,1,2,False
+"A1a,A2,A2*,A3",pos,S5,2,1,False
+"A1a,A2,A2*,A3",pos,S5,2,2,False
+"A1a,A2,A2*,A3",pos,S5,2,3,False
+"A1a,A2,A2*,A3",pos,S5,3,1,False
+"A1a,A2,A2*,A3",pos,S5,3,2,False
+"A1a,A2,A2*,A5",act,K,1,1,False
+"A1a,A2,A2*,A5",act,K,1,2,False
+"A1a,A2,A2*,A5",act,K,2,1,False
+"A1a,A2,A2*,A5",act,K,2,2,False
+"A1a,A2,A2*,A5",act,K,2,3,False
+"A1a,A2,A2*,A5",act,K,3,1,False
+"A1a,A2,A2*,A5",act,K,3,2,False
+"A1a,A2,A2*,A5",act,KB,1,1,False
+"A1a,A2,A2*,A5",act,KB,1,2,False
+"A1a,A2,A2*,A5",act,KB,2,1,False
+"A1a,A2,A2*,A5",act,KB,2,2,False
+"A1a,A2,A2*,A5",act,KB,2,3,False
+"A1a,A2,A2*,A5",act,KB,3,1,False
+"A1a,A2,A2*,A5",act,KB,3,2,False
+"A1a,A2,A2*,A5",act,KT,1,1,False
+"A1a,A2,A2*,A5",act,KT,1,2,False
+"A1a,A2,A2*,A5",act,KT,2,1,False
+"A1a,A2,A2*,A5",act,KT,2,2,False
+"A1a,A2,A2*,A5",act,KT,2,3,False
+"A1a,A2,A2*,A5",act,KT,3,1,False
+"A1a,A2,A2*,A5",act,KT,3,2,False
+"A1a,A2,A2*,A5",act,S4,1,1,False
+"A1a,A2,A2*,A5",act,S4,1,2,False
+"A1a,A2,A2*,A5",act,S4,2,1,False
+"A1a,A2,A2*,A5",act,S4,2,2,False
+"A1a,A2,A2*,A5",act,S4,2,3,False
+"A1a,A2,A2*,A5",act,S4,3,1,False
+"A1a,A2,A2*,A5",act,S4,3,2,False
+"A1a,A2,A2*,A5",act,S5,1,1,False
+"A1a,A2,A2*,A5",act,S5,1,2,False
+"A1a,A2,A2*,A5",act,S5,2,1,False
+"A1a,A2,A2*,A5",act,S5,2,2,False
+"A1a,A2,A2*,A5",act,S5,2,3,False
+"A1a,A2,A2*,A5",act,S5,3,1,False
+"A1a,A2,A2*,A5",act,S5,3,2,False
+"A1a,A2,A2*,A5",pos,K,1,1,False
+"A1a,A2,A2*,A5",pos,K,1,2,False
+"A1a,A2,A2*,A5",pos,K,2,1,False
+"A1a,A2,A2*,A5",pos,K,2,2,False
+"A1a,A2,A2*,A5",pos,K,2,3,False
+"A1a,A2,A2*,A5",pos,K,3,1,False
+"A1a,A2,A2*,A5",pos,K,3,2,False
+"A1a,A2,A2*,A5",pos,KB,1,1,False
+"A1a,A2,A2*,A5",pos,KB,1,2,False
+"A1a,A2,A2*,A5",pos,KB,2,1,False
+"A1a,A2,A2*,A5",pos,KB,2,2,False
+"A1a,A2,A2*,A5",pos,KB,2,3,False
+"A1a,A2,A2*,A5",pos,KB,3,1,False
+"A1a,A2,A2*,A5",pos,KB,3,2,False
+"A1a,A2,A2*,A5",pos,KT,1,1,False
+"A1a,A2,A2*,A5",pos,KT,1,2,False
+"A1a,A2,A2*,A5",pos,KT,2,1,False
+"A1a,A2,A2*,A5",pos,KT,2,2,False
+"A1a,A2,A2*,A5",pos,KT,2,3,False
+"A1a,A2,A2*,A5",pos,KT,3,1,False
+"A1a,A2,A2*,A5",pos,KT,3,2,False
+"A1a,A2,A2*,A5",pos,S4,1,1,False
+"A1a,A2,A2*,A5",pos,S4,1,2,False
+"A1a,A2,A2*,A5",pos,S4,2,1,False
+"A1a,A2,A2*,A5",pos,S4,2,2,False
+"A1a,A2,A2*,A5",pos,S4,2,3,False
+"A1a,A2,A2*,A5",pos,S4,3,1,False
+"A1a,A2,A2*,A5",pos,S4,3,2,False
+"A1a,A2,A2*,A5",pos,S5,1,1,False
+"A1a,A2,A2*,A5",pos,S5,1,2,False
+"A1a,A2,A2*,A5",pos,S5,2,1,False
+"A1a,A2,A2*,A5",pos,S5,2,2,False
+"A1a,A2,A2*,A5",pos,S5,2,3,False
+"A1a,A2,A2*,A5",pos,S5,3,1,False
+"A1a,A2,A2*,A5",pos,S5,3,2,False

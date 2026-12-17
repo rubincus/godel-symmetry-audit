@@ -1,0 +1,70 @@
+{
+  "exp": "E10_verificador_literal",
+  "device": "cpu",
+  "threads": 2,
+  "mode": "full",
+  "seed": 20261213,
+  "estado": "NO_CIERRA",
+  "metricas": {
+    "comparaciones": 3322,
+    "desacuerdos": 0
+  },
+  "checks": [
+    {
+      "claim_id": "V2",
+      "descripcion": "desacuerdos entre la semantica literal y el codificador SMT (se espera 0)",
+      "valor": 0.0,
+      "op": "<=",
+      "tolerancia": 0,
+      "tipo": "modelacion",
+      "cumple": true
+    },
+    {
+      "claim_id": "V2",
+      "descripcion": "comparaciones realizadas (teoria con modelo, y enunciado por mundo)",
+      "valor": 3322.0,
+      "op": ">=",
+      "tolerancia": 5000,
+      "tipo": "modelacion",
+      "cumple": false
+    },
+    {
+      "claim_id": "V3",
+      "descripcion": "testigo de Anderson con P(~G): axiomas literales, G solo en 1, C* falla en 0 (1 = si)",
+      "valor": 1.0,
+      "op": ">=",
+      "tolerancia": 1,
+      "tipo": "contraejemplo",
+      "cumple": true
+    },
+    {
+      "claim_id": "V2",
+      "descripcion": "mutacion: desacuerdos de la codificacion local sin A2 frente a la literal (se espera >= 1)",
+      "valor": 1.0,
+      "op": ">=",
+      "tolerancia": 1,
+      "tipo": "contraejemplo",
+      "cumple": true
+    },
+    {
+      "claim_id": "V2",
+      "descripcion": "desacuerdos entre la codificacion local y la completa con todos los axiomas (se espera 0)",
+      "valor": 0.0,
+      "op": "<=",
+      "tolerancia": 0,
+      "tipo": "modelacion",
+      "cumple": true
+    }
+  ],
+  "meta": {
+    "id": "E10",
+    "titulo": "Codificador SMT contra la semantica literal, por mundo y por axioma retirado",
+    "claims": [
+      "V2",
+      "V3"
+    ],
+    "tipo": "modelacion",
+    "prefiere": "cpu"
+  },
+  "tiempo_s": 2702.275
+}

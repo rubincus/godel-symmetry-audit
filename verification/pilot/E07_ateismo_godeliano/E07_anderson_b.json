@@ -1,0 +1,290 @@
+[
+  {
+    "cls": "K",
+    "quant": "act",
+    "nw": 1,
+    "ni": 2,
+    "Cs": "V",
+    "PG": "x",
+    "principal": false
+  },
+  {
+    "cls": "K",
+    "quant": "act",
+    "nw": 1,
+    "ni": 3,
+    "Cs": "V",
+    "PG": "x",
+    "principal": false
+  },
+  {
+    "cls": "K",
+    "quant": "act",
+    "nw": 2,
+    "ni": 1,
+    "Cs": "x",
+    "PG": "x",
+    "principal": true
+  },
+  {
+    "cls": "K",
+    "quant": "act",
+    "nw": 2,
+    "ni": 2,
+    "Cs": "x",
+    "PG": "x",
+    "principal": false
+  },
+  {
+    "cls": "K",
+    "quant": "pos",
+    "nw": 1,
+    "ni": 2,
+    "Cs": "V",
+    "PG": "x",
+    "principal": false
+  },
+  {
+    "cls": "K",
+    "quant": "pos",
+    "nw": 1,
+    "ni": 3,
+    "Cs": "V",
+    "PG": "x",
+    "principal": false
+  },
+  {
+    "cls": "K",
+    "quant": "pos",
+    "nw": 2,
+    "ni": 1,
+    "Cs": "x",
+    "PG": "x",
+    "principal": true
+  },
+  {
+    "cls": "K",
+    "quant": "pos",
+    "nw": 2,
+    "ni": 2,
+    "Cs": "x",
+    "PG": "x",
+    "principal": false
+  },
+  {
+    "cls": "KB",
+    "quant": "act",
+    "nw": 1,
+    "ni": 2,
+    "Cs": "V",
+    "PG": "x",
+    "principal": false
+  },
+  {
+    "cls": "KB",
+    "quant": "act",
+    "nw": 1,
+    "ni": 3,
+    "Cs": "V",
+    "PG": "x",
+    "principal": false
+  },
+  {
+    "cls": "KB",
+    "quant": "act",
+    "nw": 2,
+    "ni": 1,
+    "Cs": "x",
+    "PG": "x",
+    "principal": true
+  },
+  {
+    "cls": "KB",
+    "quant": "act",
+    "nw": 2,
+    "ni": 2,
+    "Cs": "x",
+    "PG": "x",
+    "principal": true
+  },
+  {
+    "cls": "KB",
+    "quant": "pos",
+    "nw": 1,
+    "ni": 2,
+    "Cs": "V",
+    "PG": "x",
+    "principal": false
+  },
+  {
+    "cls": "KB",
+    "quant": "pos",
+    "nw": 1,
+    "ni": 3,
+    "Cs": "V",
+    "PG": "x",
+    "principal": false
+  },
+  {
+    "cls": "KB",
+    "quant": "pos",
+    "nw": 2,
+    "ni": 1,
+    "Cs": "x",
+    "PG": "x",
+    "principal": true
+  },
+  {
+    "cls": "KB",
+    "quant": "pos",
+    "nw": 2,
+    "ni": 2,
+    "Cs": "x",
+    "PG": "x",
+    "principal": false
+  },
+  {
+    "cls": "KT",
+    "quant": "act",
+    "nw": 1,
+    "ni": 2,
+    "Cs": "V",
+    "PG": "x",
+    "principal": false
+  },
+  {
+    "cls": "KT",
+    "quant": "act",
+    "nw": 1,
+    "ni": 3,
+    "Cs": "V",
+    "PG": "x",
+    "principal": false
+  },
+  {
+    "cls": "KT",
+    "quant": "act",
+    "nw": 2,
+    "ni": 1,
+    "Cs": "V",
+    "PG": "x",
+    "principal": true
+  },
+  {
+    "cls": "KT",
+    "quant": "act",
+    "nw": 2,
+    "ni": 2,
+    "Cs": "V",
+    "PG": "x",
+    "principal": false
+  },
+  {
+    "cls": "KT",
+    "quant": "pos",
+    "nw": 1,
+    "ni": 2,
+    "Cs": "V",
+    "PG": "x",
+    "principal": false
+  },
+  {
+    "cls": "KT",
+    "quant": "pos",
+    "nw": 1,
+    "ni": 3,
+    "Cs": "V",
+    "PG": "x",
+    "principal": false
+  },
+  {
+    "cls": "KT",
+    "quant": "pos",
+    "nw": 2,
+    "ni": 1,
+    "Cs": "V",
+    "PG": "x",
+    "principal": true
+  },
+  {
+    "cls": "KT",
+    "quant": "pos",
+    "nw": 2,
+    "ni": 2,
+    "Cs": "V",
+    "PG": "x",
+    "principal": false
+  },
+  {
+    "cls": "S5",
+    "quant": "act",
+    "nw": 1,
+    "ni": 2,
+    "Cs": "V",
+    "PG": "x",
+    "principal": false
+  },
+  {
+    "cls": "S5",
+    "quant": "act",
+    "nw": 1,
+    "ni": 3,
+    "Cs": "V",
+    "PG": "x",
+    "principal": false
+  },
+  {
+    "cls": "S5",
+    "quant": "act",
+    "nw": 2,
+    "ni": 1,
+    "Cs": "V",
+    "PG": "x",
+    "principal": true
+  },
+  {
+    "cls": "S5",
+    "quant": "act",
+    "nw": 2,
+    "ni": 2,
+    "Cs": "V",
+    "PG": "x",
+    "principal": true
+  },
+  {
+    "cls": "S5",
+    "quant": "pos",
+    "nw": 1,
+    "ni": 2,
+    "Cs": "V",
+    "PG": "x",
+    "principal": false
+  },
+  {
+    "cls": "S5",
+    "quant": "pos",
+    "nw": 1,
+    "ni": 3,
+    "Cs": "V",
+    "PG": "x",
+    "principal": false
+  },
+  {
+    "cls": "S5",
+    "quant": "pos",
+    "nw": 2,
+    "ni": 1,
+    "Cs": "V",
+    "PG": "x",
+    "principal": true
+  },
+  {
+    "cls": "S5",
+    "quant": "pos",
+    "nw": 2,
+    "ni": 2,
+    "Cs": "V",
+    "PG": "x",
+    "principal": true
+  }
+]

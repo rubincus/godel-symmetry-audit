@@ -1,0 +1,22 @@
+{
+  "worlds": 4,
+  "individuals": [
+    1,
+    2
+  ],
+  "representatives": 3044,
+  "admitting_representatives": 120,
+  "labelled": 65536,
+  "admitting_labelled": 2313,
+  "z3_calls": 6088,
+  "disagreements": 0,
+  "unknown": 0,
+  "maximal_intersecting": [
+    1,
+    2,
+    4,
+    12,
+    81,
+    2646
+  ]
+}

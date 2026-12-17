@@ -1,0 +1,6 @@
+{
+  "device": "cpu (numpy, sin torch)",
+  "marcos_total": 33620480,
+  "segundos": 52.95773800001189,
+  "tasa": 634854.9101548191
+}

@@ -1,0 +1,4 @@
+# Direct dependencies for checks/ and the CPU numerical modules on Python 3.12
+z3-solver==5.5.0.0
+numpy==2.4.6
+matplotlib==3.11.1

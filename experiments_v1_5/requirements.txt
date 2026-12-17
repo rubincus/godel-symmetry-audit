@@ -1,0 +1,13 @@
+# Nucleo del pack. torch se instala aparte con el indice CUDA (ver INSTALAR_DEPENDENCIAS).
+numpy>=2.0
+scipy>=1.13
+sympy>=1.13
+mpmath>=1.3
+pandas>=2.2
+matplotlib>=3.9
+tqdm>=4.66
+psutil>=6.0
+threadpoolctl>=3.5
+openpyxl>=3.1
+# Agrega debajo las librerias especificas del pack, con version fijada.
+z3-solver>=4.13

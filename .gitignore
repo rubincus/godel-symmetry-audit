@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.venv/
+Results_of_Modelation/
+local-*/
+.pytest_cache/

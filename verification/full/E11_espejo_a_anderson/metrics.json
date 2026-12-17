@@ -1,0 +1,41 @@
+{
+  "exp": "E11_espejo_a_anderson",
+  "device": "cpu",
+  "threads": 16,
+  "mode": "full",
+  "seed": 20261213,
+  "estado": "CIERRA",
+  "metricas": {
+    "combinaciones_por_teoria": 70
+  },
+  "checks": [
+    {
+      "claim_id": "V4",
+      "descripcion": "combinaciones sin modelo de {A1a, A2, A2*} (positividad vacia; se espera 0)",
+      "valor": 0.0,
+      "op": "<=",
+      "tolerancia": 0,
+      "tipo": "ejemplo",
+      "cumple": true
+    },
+    {
+      "claim_id": "V4",
+      "descripcion": "combinaciones con modelo de {A1a, A2, A2*} mas A3, mas A5 o mas todo A (se espera 0)",
+      "valor": 0.0,
+      "op": "<=",
+      "tolerancia": 0,
+      "tipo": "contraejemplo",
+      "cumple": true
+    }
+  ],
+  "meta": {
+    "id": "E11",
+    "titulo": "Espejo de clausura en Anderson: positividad vacia y desglose por axiomas",
+    "claims": [
+      "V4"
+    ],
+    "tipo": "contraejemplo",
+    "prefiere": "cpu"
+  },
+  "tiempo_s": 11.582
+}

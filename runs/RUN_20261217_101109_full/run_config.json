@@ -1,0 +1,41 @@
+{
+  "configuracion": "cpu",
+  "modo": "full",
+  "hilos": 2,
+  "semilla": 20261213,
+  "ranuras": [
+    {
+      "device": "cpu",
+      "kind": "cpu",
+      "threads": 2,
+      "vram_gb": 0
+    }
+  ],
+  "tiempo_pared_s": 7679.39,
+  "tiempo_estimado_s": null,
+  "estimaciones_s": {
+    "E06": {},
+    "E09": {},
+    "E10": {},
+    "E11": {}
+  },
+  "fecha": "2026-12-17T12:19:08",
+  "pack": "PACK_EXPERIMENTOS_SIMETRIA_GODEL_v1_5",
+  "argv": [
+    "--mode",
+    "full",
+    "--device",
+    "cpu",
+    "--workers",
+    "2",
+    "--yes",
+    "--no-turbo",
+    "--no-estimate",
+    "--only",
+    "E06,E09,E10,E11"
+  ],
+  "gpu_turbo": {
+    "omitido": true
+  },
+  "temperatura_maxima_c": {}
+}

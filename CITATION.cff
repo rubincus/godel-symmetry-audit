@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite this snapshot when using these computational materials."
+title: "What breaks the symmetry? A finite-model audit of positivity postulates in Gödel-style ontological arguments — computational materials"
+authors:
+  - family-names: Rojas-Valdivia
+    given-names: Luis
+  - family-names: García
+    given-names: José
+type: software
+version: "audit-v1.5.1"
+date-released: "2026-12-17"
+repository-code: "https://github.com/rubincus/godel-symmetry-audit"
+keywords:
+  - modal logic
+  - finite model search
+  - higher-order logic
+  - Kripke semantics
+  - SMT

@@ -1,0 +1,60 @@
+{
+  "sistema": {
+    "so": "Linux 6.18.44-fc-v2771",
+    "version_so": "#1 SMP PREEMPT_DYNAMIC @0",
+    "maquina": "x86_64",
+    "python": "3.13.18",
+    "ejecutable": "/usr/local/bin/python3"
+  },
+  "cpu": {
+    "modelo": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "nucleos_logicos": 2,
+    "nucleos_fisicos": 2,
+    "ram_total_gb": 7.8,
+    "ram_libre_gb": 7.5
+  },
+  "paquetes": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0",
+    "pandas": "3.0.5",
+    "matplotlib": "3.11.2",
+    "tqdm": null,
+    "psutil": "7.2.2",
+    "threadpoolctl": "3.7.0",
+    "numba": null,
+    "torch": "2.15.0",
+    "torchdiffeq": null,
+    "torch-geometric": null,
+    "deepxde": null,
+    "cupy-cuda12x": null,
+    "jax": null,
+    "optuna": null,
+    "pymoo": null,
+    "scikit-learn": "1.9.1",
+    "h5py": null,
+    "openpyxl": "3.1.5",
+    "z3-solver": "5.5.0.0"
+  },
+  "nvidia_smi": [],
+  "torch": {
+    "instalado": true,
+    "version": "2.15.0+cu132",
+    "cuda_compilada": "13.2",
+    "cudnn": 92600,
+    "cuda_disponible": false,
+    "arquitecturas": [],
+    "gpus": [],
+    "avisos": [
+      "torch no ve ninguna GPU CUDA (build solo CPU, driver ausente o entorno equivocado)."
+    ]
+  },
+  "avisos": [
+    "torch no ve ninguna GPU CUDA (build solo CPU, driver ausente o entorno equivocado).",
+    "Falta el paquete tqdm: ejecuta INSTALAR_DEPENDENCIAS.",
+    "Solo 7.5 GB de RAM libres: reduce --workers o cierra procesos."
+  ],
+  "gpus_operativas": [],
+  "gpus_info": {}
+}

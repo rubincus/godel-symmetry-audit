@@ -1,0 +1,73 @@
+{
+  "exp": "E08_contramodelos_minimos",
+  "device": "cpu",
+  "threads": 16,
+  "mode": "full",
+  "seed": 20261213,
+  "estado": "CIERRA",
+  "metricas": {
+    "objetivos": 15,
+    "hallados": 15
+  },
+  "checks": [
+    {
+      "claim_id": "T3",
+      "descripcion": "tamano nw*ni del contramodelo minimo de P1* en S/K (se espera 2: dos mundos, un individuo)",
+      "valor": 2.0,
+      "op": "<=",
+      "tolerancia": 2,
+      "tipo": "contraejemplo",
+      "cumple": true
+    },
+    {
+      "claim_id": "T4",
+      "descripcion": "tamano del contramodelo minimo del colapso en S/KT (se espera 2)",
+      "valor": 2.0,
+      "op": "<=",
+      "tolerancia": 2,
+      "tipo": "contraejemplo",
+      "cumple": true
+    },
+    {
+      "claim_id": "T5",
+      "descripcion": "tamano del contramodelo minimo de C en S/K (se espera <= 2)",
+      "valor": 2.0,
+      "op": "<=",
+      "tolerancia": 2,
+      "tipo": "contraejemplo",
+      "cumple": true
+    },
+    {
+      "claim_id": "C3",
+      "descripcion": "tamano del modelo minimo de Anderson con P no principal (se espera <= 4)",
+      "valor": 2.0,
+      "op": "<=",
+      "tolerancia": 4,
+      "tipo": "contraejemplo",
+      "cumple": true
+    },
+    {
+      "claim_id": "T11",
+      "descripcion": "tamano del modelo minimo de S_b, necesariamente no principal (se espera 3)",
+      "valor": 3.0,
+      "op": "<=",
+      "tolerancia": 3,
+      "tipo": "contraejemplo",
+      "cumple": true
+    }
+  ],
+  "meta": {
+    "id": "E08",
+    "titulo": "Contramodelos minimos de P1*, C, MC y de la principalidad",
+    "claims": [
+      "T3",
+      "T4",
+      "T5",
+      "C3",
+      "T11"
+    ],
+    "tipo": "contraejemplo",
+    "prefiere": "cpu"
+  },
+  "tiempo_s": 3.108
+}

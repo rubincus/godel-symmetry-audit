@@ -1,0 +1,5 @@
+[E10_verificador_literal] check V2: desacuerdos entre la semantica literal y el codificador SMT (se espera 0) -> 0 <= 0 : CUMPLE
+[E10_verificador_literal] check V2: comparaciones realizadas (teoria con modelo, y enunciado por mundo) -> 21025 >= 5000 : CUMPLE
+[E10_verificador_literal] check V3: testigo de Anderson con P(~G): axiomas literales, G solo en 1, C* falla en 0 (1 = si) -> 1 >= 1 : CUMPLE
+[E10_verificador_literal] check V2: mutacion: desacuerdos de la codificacion local sin A2 frente a la literal (se espera >= 1) -> 1 >= 1 : CUMPLE
+[E10_verificador_literal] check V2: desacuerdos entre la codificacion local y la completa con todos los axiomas (se espera 0) -> 0 <= 0 : CUMPLE

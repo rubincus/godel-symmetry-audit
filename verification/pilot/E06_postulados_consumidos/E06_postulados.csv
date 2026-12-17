@@ -1,0 +1,35 @@
+variant,cls,quant,claim,nw,ni,valido,necesarios,ablaciones,testigos,segundos
+A,K,act,P1,2,2,valid,A2|A3,"{'A1': 'valid', 'A2': 'countermodel', 'A3': 'countermodel', 'A4': 'valid', 'A4b': 'valid', 'A5': 'valid'}","{'A2': 'w=1 R[0>0;1>0] G[0:0;1:0]', 'A3': 'w=1 R[0>0;0>1;1>0] G[0:;1:0]'}",0.9005771999945864
+A,K,pos,P1,2,2,valid,A3,"{'A1': 'valid', 'A2': 'valid', 'A3': 'countermodel', 'A4': 'valid', 'A4b': 'valid', 'A5': 'valid'}",{'A3': 'w=1 R[0>0;0>1;1>0] G[0:;1:0]'},0.6027526999969268
+A,KB,act,C,2,2,valid,A1|A2|A3,"{'A1': 'countermodel', 'A2': 'countermodel', 'A3': 'countermodel', 'A4': 'valid', 'A4b': 'valid', 'A5': 'valid'}","{'A1': 'w=0 R[0>0] G[0:;1:01]', 'A2': 'w=0 R[0>0] G[0:1;1:]', 'A3': 'w=0 R[0>0;0>1;1>0] G[0:;1:]'}",0.49030459999630693
+A,KB,pos,C,2,2,valid,A1|A2|A3,"{'A1': 'countermodel', 'A2': 'countermodel', 'A3': 'countermodel', 'A4': 'valid', 'A4b': 'valid', 'A5': 'valid'}","{'A1': 'w=0 R[0>0] G[0:;1:01]', 'A2': 'w=0 R[0>0;1>1] G[0:;1:0]', 'A3': 'w=0 R[0>0;0>1;1>0] G[0:;1:]'}",0.37734970000747126
+A,KT,act,P1,2,2,valid,A2,"{'A1': 'valid', 'A2': 'countermodel', 'A3': 'valid', 'A4': 'valid', 'A4b': 'valid', 'A5': 'valid'}",{'A2': 'w=0 R[0>0;0>1;1>0;1>1] G[0:0;1:0]'},0.4593559000059031
+A,KT,pos,P1,2,2,valid,,"{'A1': 'valid', 'A2': 'valid', 'A3': 'valid', 'A4': 'valid', 'A4b': 'valid', 'A5': 'valid'}",{},0.3023053000069922
+A,S5,act,C,2,2,valid,A1|A2|A3,"{'A1': 'countermodel', 'A2': 'countermodel', 'A3': 'countermodel', 'A4': 'valid', 'A4b': 'valid', 'A5': 'valid'}","{'A1': 'w=0 R[0>0;0>1;1>0;1>1] G[0:;1:]', 'A2': 'w=0 R[0>0;0>1;1>0;1>1] G[0:1;1:1]', 'A3': 'w=0 R[0>0;0>1;1>0;1>1] G[0:;1:]'}",0.26867079999647103
+A,S5,pos,C,2,2,valid,A1|A2|A3,"{'A1': 'countermodel', 'A2': 'countermodel', 'A3': 'countermodel', 'A4': 'valid', 'A4b': 'valid', 'A5': 'valid'}","{'A1': 'w=0 R[0>0;0>1;1>0;1>1] G[0:;1:]', 'A2': 'w=0 R[0>0;1>1] G[0:;1:0]', 'A3': 'w=0 R[0>0;0>1;1>0;1>1] G[0:;1:]'}",0.18527329999778885
+F,K,act,C,2,2,valid,A1|A2|A4|A5,"{'A1': 'countermodel', 'A2': 'countermodel', 'A3': 'valid', 'A4': 'countermodel', 'A5': 'countermodel'}","{'A1': 'w=0 R[0>0] G[0:;1:]', 'A2': 'w=0 R[0>0] G[0:;1:0]', 'A4': 'w=0 R[0>1;1>0] G[0:0;1:1]', 'A5': 'w=0 R[0>0;0>1;1>0] G[0:0;1:0]'}",0.19607039999391418
+F,K,pos,C,2,2,valid,A1,"{'A1': 'countermodel', 'A2': 'valid', 'A3': 'valid', 'A4': 'valid', 'A5': 'valid'}",{'A1': 'w=0 R[0>0] G[0:;1:]'},0.15432099999452475
+F,K,act,MC,2,2,countermodel,,{},{},0.016755099990405142
+F,K,pos,MC,2,2,countermodel,,{},{},0.015504000009968877
+F,K,act,P1,2,2,valid,A1|A4|A5,"{'A1': 'countermodel', 'A2': 'valid', 'A3': 'valid', 'A4': 'countermodel', 'A5': 'countermodel'}","{'A1': 'w=0 R[0>1] G[0:0;1:]', 'A4': 'w=0 R[0>1;1>0] G[0:1;1:0]', 'A5': 'w=0 R[0>0;0>1;1>0] G[0:0;1:0]'}",0.2375006999936886
+F,K,pos,P1,2,2,valid,A1,"{'A1': 'countermodel', 'A2': 'valid', 'A3': 'valid', 'A4': 'valid', 'A5': 'valid'}",{'A1': 'w=0 R[0>1] G[0:01;1:]'},0.15980029999627732
+S,K,act,P1,2,2,valid,A5,"{'A1': 'valid', 'A2': 'valid', 'A3': 'valid', 'A4': 'valid', 'A5': 'countermodel'}",{'A5': 'w=0 R[0>0;0>1;1>0] G[0:0;1:]'},0.764158200006932
+S,K,pos,P1,2,2,valid,A5,"{'A1': 'valid', 'A2': 'valid', 'A3': 'valid', 'A4': 'valid', 'A5': 'countermodel'}",{'A5': 'w=0 R[0>0;0>1;1>0] G[0:0;1:]'},0.49694509999244474
+S,K,act,PG,2,2,valid,,"{'A1': 'valid', 'A2': 'valid', 'A3': 'valid', 'A4': 'valid', 'A5': 'valid'}",{},0.7867205999937141
+S,K,pos,PG,2,2,valid,,"{'A1': 'valid', 'A2': 'valid', 'A3': 'valid', 'A4': 'valid', 'A5': 'valid'}",{},0.5498130000050878
+S,K,act,T1,2,2,valid,A1|A2,"{'A1': 'countermodel', 'A2': 'countermodel', 'A3': 'valid', 'A4': 'valid', 'A5': 'valid'}","{'A1': 'w=0 R[] G[0:;1:]', 'A2': 'w=0 R[] G[0:1;1:0]'}",0.4355199999990873
+S,K,pos,T1,2,2,valid,A1|A2,"{'A1': 'countermodel', 'A2': 'countermodel', 'A3': 'valid', 'A4': 'valid', 'A5': 'valid'}","{'A1': 'w=0 R[] G[0:;1:]', 'A2': 'w=0 R[] G[0:;1:1]'}",0.2925154999975348
+S,K,act,T2,2,2,valid,A1,"{'A1': 'countermodel', 'A2': 'valid', 'A3': 'valid', 'A4': 'valid', 'A5': 'valid'}",{'A1': 'w=0 R[0>0] G[0:01;1:]'},0.700639400005457
+S,K,pos,T2,2,2,valid,A1,"{'A1': 'countermodel', 'A2': 'valid', 'A3': 'valid', 'A4': 'valid', 'A5': 'valid'}",{'A1': 'w=0 R[0>0] G[0:01;1:]'},0.4153717000008328
+S,KB,act,C,2,2,valid,A1|A2|A5,"{'A1': 'countermodel', 'A2': 'countermodel', 'A3': 'valid', 'A4': 'valid', 'A5': 'countermodel'}","{'A1': 'w=0 R[0>0] G[0:;1:]', 'A2': 'w=0 R[0>0] G[0:;1:1]', 'A5': 'w=0 R[0>0;0>1;1>0] G[0:1;1:]'}",0.31630230000882875
+S,KB,pos,C,2,2,valid,A1|A2|A5,"{'A1': 'countermodel', 'A2': 'countermodel', 'A3': 'valid', 'A4': 'valid', 'A5': 'countermodel'}","{'A1': 'w=0 R[0>0] G[0:;1:]', 'A2': 'w=0 R[0>0] G[0:;1:0]', 'A5': 'w=0 R[0>0;0>1;1>0] G[0:0;1:]'}",0.22237690001202282
+S,KB,act,MC,2,2,valid,A1|A2|A5,"{'A1': 'countermodel', 'A2': 'countermodel', 'A3': 'valid', 'A4': 'valid', 'A5': 'countermodel'}","{'A1': 'w=0 R[0>1;1>0] G[0:;1:]', 'A2': 'w=0 R[0>1;1>0] G[0:;1:]', 'A5': 'w=0 R[0>0;0>1;1>0] G[0:1;1:]'}",0.38406069998745807
+S,KB,pos,MC,2,2,valid,A1|A2|A5,"{'A1': 'countermodel', 'A2': 'countermodel', 'A3': 'valid', 'A4': 'valid', 'A5': 'countermodel'}","{'A1': 'w=0 R[0>1;1>0] G[0:;1:]', 'A2': 'w=0 R[0>1;1>0] G[0:;1:]', 'A5': 'w=0 R[0>0;0>1;1>0] G[0:1;1:]'}",0.250692200002959
+S,KB,act,P1,2,2,valid,A5,"{'A1': 'valid', 'A2': 'valid', 'A3': 'valid', 'A4': 'valid', 'A5': 'countermodel'}",{'A5': 'w=0 R[0>0;0>1;1>0] G[0:0;1:]'},0.4943213999940781
+S,KB,pos,P1,2,2,valid,A5,"{'A1': 'valid', 'A2': 'valid', 'A3': 'valid', 'A4': 'valid', 'A5': 'countermodel'}",{'A5': 'w=0 R[0>0;0>1;1>0] G[0:0;1:]'},0.24603930000739638
+S,KT,act,P1,2,2,valid,A5,"{'A1': 'valid', 'A2': 'valid', 'A3': 'valid', 'A4': 'valid', 'A5': 'countermodel'}",{'A5': 'w=0 R[0>0;0>1;1>0;1>1] G[0:0;1:]'},0.3083784000045853
+S,KT,pos,P1,2,2,valid,A5,"{'A1': 'valid', 'A2': 'valid', 'A3': 'valid', 'A4': 'valid', 'A5': 'countermodel'}",{'A5': 'w=0 R[0>0;0>1;1>0;1>1] G[0:0;1:]'},0.18722059999709018
+S,S5,act,C,2,2,valid,A1|A2|A5,"{'A1': 'countermodel', 'A2': 'countermodel', 'A3': 'valid', 'A4': 'valid', 'A5': 'countermodel'}","{'A1': 'w=0 R[0>0;0>1;1>0;1>1] G[0:;1:]', 'A2': 'w=0 R[0>0;0>1;1>0;1>1] G[0:;1:]', 'A5': 'w=0 R[0>0;0>1;1>0;1>1] G[0:;1:1]'}",0.16473789999145083
+S,S5,pos,C,2,2,valid,A1|A2|A5,"{'A1': 'countermodel', 'A2': 'countermodel', 'A3': 'valid', 'A4': 'valid', 'A5': 'countermodel'}","{'A1': 'w=0 R[0>0;0>1;1>0;1>1] G[0:;1:]', 'A2': 'w=0 R[0>0;0>1;1>0;1>1] G[0:;1:]', 'A5': 'w=0 R[0>0;0>1;1>0;1>1] G[0:0;1:]'}",0.08862010001030285
+S,S5,act,MC,2,2,valid,A1|A2|A5,"{'A1': 'countermodel', 'A2': 'countermodel', 'A3': 'valid', 'A4': 'valid', 'A5': 'countermodel'}","{'A1': 'w=0 R[0>0;0>1;1>0;1>1] G[0:;1:]', 'A2': 'w=0 R[0>0;0>1;1>0;1>1] G[0:;1:]', 'A5': 'w=0 R[0>0;0>1;1>0;1>1] G[0:0;1:]'}",0.1707001000031596
+S,S5,pos,MC,2,2,valid,A1|A2|A5,"{'A1': 'countermodel', 'A2': 'countermodel', 'A3': 'valid', 'A4': 'valid', 'A5': 'countermodel'}","{'A1': 'w=0 R[0>0;0>1;1>0;1>1] G[0:;1:]', 'A2': 'w=0 R[0>0;0>1;1>0;1>1] G[0:;1:]', 'A5': 'w=0 R[0>0;0>1;1>0;1>1] G[0:0;1:]'}",0.06906799999705981
