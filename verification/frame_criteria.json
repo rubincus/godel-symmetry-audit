@@ -1,0 +1,93 @@
+{
+  "Aplus_recurrence": {
+    "K": [
+      1,
+      6,
+      71,
+      2479,
+      347462
+    ],
+    "KB": [
+      1,
+      2,
+      5,
+      15,
+      52
+    ],
+    "KT": [
+      1,
+      4,
+      26,
+      395,
+      23397
+    ],
+    "S4": [
+      1,
+      4,
+      26,
+      255,
+      3642
+    ],
+    "S5": [
+      1,
+      2,
+      5,
+      15,
+      52
+    ]
+  },
+  "euclidean_pointed": 4902,
+  "fixed_domains": {
+    "nonconstant": 672,
+    "total": 1396
+  },
+  "labelled": [
+    {
+      "A": 1,
+      "Aplus": 1,
+      "S": 1,
+      "frames": 2,
+      "worlds": 1
+    },
+    {
+      "A": 6,
+      "Aplus": 6,
+      "S": 5,
+      "frames": 16,
+      "worlds": 2
+    },
+    {
+      "A": 77,
+      "Aplus": 71,
+      "S": 61,
+      "frames": 512,
+      "worlds": 3
+    },
+    {
+      "A": 2823,
+      "Aplus": 2479,
+      "S": 2313,
+      "frames": 65536,
+      "worlds": 4
+    }
+  ],
+  "matched_cases": {
+    "A0_none_act": 52,
+    "A0_none_pos": 52,
+    "A_none_act": 52,
+    "A_none_pos": 52,
+    "S_b_act": 52,
+    "S_b_pos": 52,
+    "S_none_act": 52,
+    "S_none_pos": 52
+  },
+  "self_dual_counts": [
+    1,
+    2,
+    4,
+    12,
+    81,
+    2646
+  ],
+  "table5_source_rows": 120
+}

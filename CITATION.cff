@@ -7,7 +7,7 @@ authors:
   - family-names: García
     given-names: José
 type: software
-version: "audit-v1.7.0"
+version: "audit-v1.8.0"
 date-released: "2026-12-17"
 repository-code: "https://github.com/rubincus/godel-symmetry-audit"
 keywords:

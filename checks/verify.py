@@ -9,6 +9,7 @@ import replay
 import comparisons
 import global_validity
 import rigid
+import frame_criteria
 
 ROOT = Path(__file__).resolve().parents[1]
 B1 = ROOT / "runs/RUN_20261217_101109_full"
@@ -126,6 +127,7 @@ if __name__ == "__main__":
     print("S4: 29 vs 26 labelled frames. Scott: 673 pointed models. Wernhard: 9,446 pointed frames.")
     replay.main(V / "anderson_a4a")
     global_validity.verify()
+    frame_criteria.verify()
     rigid.rigid(V / "grid/cases.csv")
 
     # Compare regenerated rows with the supplied evidence. Ignore machine times and
