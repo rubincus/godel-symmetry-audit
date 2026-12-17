@@ -7,6 +7,8 @@ from collections import Counter, defaultdict
 from pathlib import Path
 import replay
 import comparisons
+import global_validity
+import rigid
 
 ROOT = Path(__file__).resolve().parents[1]
 B1 = ROOT / "runs/RUN_20261217_101109_full"
@@ -123,6 +125,8 @@ if __name__ == "__main__":
     print("Anderson: 312 paired cases. Frame counts differ in 24 cases. All 3,120 verdicts agree.")
     print("S4: 29 vs 26 labelled frames. Scott: 673 pointed models. Wernhard: 9,446 pointed frames.")
     replay.main(V / "anderson_a4a")
+    global_validity.verify()
+    rigid.rigid(V / "grid/cases.csv")
 
     # Compare regenerated rows with the supplied evidence. Ignore machine times and
     # solver-dependent witness summaries. Compare the full ablation verdicts.

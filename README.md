@@ -4,7 +4,7 @@ Computational materials for *A finite-model audit of positivity postulates in G�
 
 The experiments compare Scott’s system (S), two Anderson formulations and a rigid extensional variant (F). They test the direct axioms and changes to positivity, over five Kripke frame classes and two quantification regimes. The search is bounded. A checked countermodel refutes a universal statement. Failure to find one only establishes the reported bound.
 
-**Snapshot** `audit-v1.6.0` adds a paired Anderson grid, independent finite comparisons and witness verification for both grids. The previous [snapshot](https://github.com/rubincus/godel-symmetry-audit/tree/audit-v1.5.1) remains available. This version retains the original v1.5 experiment pack, two archived invocations and additional checks. The historical run A from version 1.4 is unavailable. The independently rerun grid below covers 936 of the 1,224 cases described for A. It uses the v1.5 encoder and a new aggregation driver. The other 288 cases are outside this snapshot. No manuscript or editorial correspondence is included.
+**Snapshot** `audit-v1.7.0` adds the count and complete list of admissible five-world frames validating C everywhere, a check of the reverse implication under symmetry and seriality, and an independent enumeration for rigid properties. The [paired Anderson comparison](https://github.com/rubincus/godel-symmetry-audit/tree/audit-v1.6.0) and the [first archived grid](https://github.com/rubincus/godel-symmetry-audit/tree/audit-v1.5.1) remain available. This version retains the original v1.5 experiment pack, two archived invocations and additional checks. The historical run A from version 1.4 is unavailable. The independently rerun grid below covers 936 of the 1,224 cases described for A. It uses the v1.5 encoder and a new aggregation driver. The other 288 cases are outside this snapshot. No manuscript or editorial correspondence is included.
 
 ## Verify the deposited results
 
@@ -16,7 +16,32 @@ python checks/verify.py
 
 This checks file hashes and totals, recomputes cell summaries and evaluates 2,002 main-grid and 794 additional countermodels at the recorded worlds. It reruns the finite enumerations below and compares both grids by class, regime, theory and size. Witness replay alone cannot establish the absence of a model.
 
-## Three comparisons in v1.6.0
+## Global validity, serial symmetric frames and rigid properties
+
+**Why 196?** The [original E09 census](runs/RUN_20261217_101109_full/E09_censo_marcos_gpu/E09_censo.csv) records admissibility by frame and the fraction of *worlds* satisfying each target. In the five-world K row, C holds at 442,505 of 1,703,005 frame–world pairs (25.98%). The additional question asks for the *frames* in which C holds at every world in every full possibilist Scott model. We restrict the denominator to frames admitting a model. Exactly **196 of 340,601** labelled frames meet this condition (0.0575%). These are a subset of the existing census.
+
+By Corollary 4.10 each world must have its component's sink as its sole successor. Such a relation is the graph of an idempotent map f, so f(f(x)) = f(x). Choose k fixed points from n labels and assign each remaining label to one of those k points. Summing binomial(n,k) × k^(n−k) over k = 1,…,n gives the classical [count of idempotent maps](https://www.sciencedirect.com/science/article/pii/S0021980067800024). The application to Scott frames is Proposition 4.13.
+
+| Number of sinks | 1 | 2 | 3 | 4 | 5 | Total |
+|---|---:|---:|---:|---:|---:|---:|
+| Admissible frames | 327,680 | 12,160 | 720 | 40 | 1 | 340,601 |
+| C at every world | 5 | 80 | 90 | 20 | 1 | 196 |
+
+In the [complete list of 196 relations](verification/global_validity/five_worlds.csv), labels run from 0 through 4. Column `fi` specifies the sole successor of i, so each row encodes exactly five arrows, including loops. Frame IDs follow lexicographic order. The [counts](verification/global_validity/counts.json) give the results for one through five worlds. The [enumerator](checks/global_validity.py) generates all admissible relations from the sink criterion, checks Wernhard's condition at each world, compares local shares to E09 and matches the exact set of globally valid graphs against all n^n functions filtered by idempotence. This comparison does not count vacuously valid inconsistent frames.
+
+**Reverse possibility.** The same program tests every persistent valuation of Q on serial symmetric labelled frames of one through four worlds, including frames outside S5. The formulas ◇¬Q and □¬Q agree in all 8,898 pointed valuations. Here persistence means Q → □Q at every world.
+
+**Rigid F.** [A separate enumerator](checks/rigid.py) quantifies over subsets of the individual domain, evaluates the definitions directly, and checks all 312 F cases, 26,070 instances and 3,120 case–target verdicts against the main grid. These are rechecks of existing cases. The solver and the witness evaluator are not imported.
+
+All three checks run under `python checks/verify.py`. To run them separately or regenerate the census in a fresh directory, use the following commands.
+
+```sh
+python checks/global_validity.py
+python checks/global_validity.py --output local-global
+python checks/rigid.py
+```
+
+## Three comparisons introduced in v1.6.0
 
 The archived encoder and experiment folders keep their original names. The labels for the two Anderson theories are as follows.
 
@@ -81,7 +106,7 @@ The original [launcher and modules](experiments_v1_5) are supplied for reference
 
 ## Read the main grid
 
-A case fixes system, frame class, regime, mirror, number of worlds and domain size. All classes use domain sizes 1–4 at one world, 1–3 at two, 1–2 at three, and 1 at four. KB and S5 also use five worlds with one individual. The 52 class–size pairs are crossed with 18 choices of system, regime and theory. Each of the 936 cases has ten targets.
+A case fixes system, frame class, regime, mirror, number of worlds and domain size. All classes use domain sizes 1–4 at one world, 1–3 at two, 1–2 at three, and 1 at four. KB and S5 also use five worlds with one individual. A verdict is aggregated over frame representatives at a fixed case and target. Hence identical verdicts can coexist with different counts of admitting representatives. The 52 class–size pairs are crossed with 18 choices of system, regime and theory. Each of the 936 cases has ten targets.
 
 * `x` means a refutation, `V` means a model exists and no refutation was found within the bound, and `-` means no model in the tested range. The ten targets give 2,002, 3,448 and 3,910 entries respectively.
 * `pos` uses the whole domain at every world. `act` allows arbitrary nonempty existence sets, including constant ones. `none` is the direct theory. Mirrors `b` and `c` replace positivity of G and NE by positivity of their complements. Mirror `a` adds closure of negative properties and is handled separately.

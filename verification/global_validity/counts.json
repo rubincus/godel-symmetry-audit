@@ -1,0 +1,155 @@
+{
+  "scott": [
+    {
+      "worlds": 1,
+      "admissible": 1,
+      "frame_world_pairs": 1,
+      "pairs_with_Q": 1,
+      "pairs_with_C": 1,
+      "global_C": 1,
+      "by_sinks": [
+        {
+          "sinks": 1,
+          "admissible": 1,
+          "global_C": 1
+        }
+      ]
+    },
+    {
+      "worlds": 2,
+      "admissible": 5,
+      "frame_world_pairs": 10,
+      "pairs_with_Q": 6,
+      "pairs_with_C": 8,
+      "global_C": 3,
+      "by_sinks": [
+        {
+          "sinks": 1,
+          "admissible": 4,
+          "global_C": 2
+        },
+        {
+          "sinks": 2,
+          "admissible": 1,
+          "global_C": 1
+        }
+      ]
+    },
+    {
+      "worlds": 3,
+      "admissible": 61,
+      "frame_world_pairs": 183,
+      "pairs_with_Q": 75,
+      "pairs_with_C": 105,
+      "global_C": 10,
+      "by_sinks": [
+        {
+          "sinks": 1,
+          "admissible": 48,
+          "global_C": 3
+        },
+        {
+          "sinks": 2,
+          "admissible": 12,
+          "global_C": 6
+        },
+        {
+          "sinks": 3,
+          "admissible": 1,
+          "global_C": 1
+        }
+      ]
+    },
+    {
+      "worlds": 4,
+      "admissible": 2313,
+      "frame_world_pairs": 9252,
+      "pairs_with_Q": 2604,
+      "pairs_with_C": 3528,
+      "global_C": 41,
+      "by_sinks": [
+        {
+          "sinks": 1,
+          "admissible": 2048,
+          "global_C": 4
+        },
+        {
+          "sinks": 2,
+          "admissible": 240,
+          "global_C": 24
+        },
+        {
+          "sinks": 3,
+          "admissible": 24,
+          "global_C": 12
+        },
+        {
+          "sinks": 4,
+          "admissible": 1,
+          "global_C": 1
+        }
+      ]
+    },
+    {
+      "worlds": 5,
+      "admissible": 340601,
+      "frame_world_pairs": 1703005,
+      "pairs_with_Q": 354325,
+      "pairs_with_C": 442505,
+      "global_C": 196,
+      "by_sinks": [
+        {
+          "sinks": 1,
+          "admissible": 327680,
+          "global_C": 5
+        },
+        {
+          "sinks": 2,
+          "admissible": 12160,
+          "global_C": 80
+        },
+        {
+          "sinks": 3,
+          "admissible": 720,
+          "global_C": 90
+        },
+        {
+          "sinks": 4,
+          "admissible": 40,
+          "global_C": 20
+        },
+        {
+          "sinks": 5,
+          "admissible": 1,
+          "global_C": 1
+        }
+      ]
+    }
+  ],
+  "reverse": [
+    {
+      "worlds": 1,
+      "serial_symmetric": 1,
+      "persistent_assignments": 2,
+      "pointed_assignments": 2
+    },
+    {
+      "worlds": 2,
+      "serial_symmetric": 5,
+      "persistent_assignments": 12,
+      "pointed_assignments": 24
+    },
+    {
+      "worlds": 3,
+      "serial_symmetric": 45,
+      "persistent_assignments": 120,
+      "pointed_assignments": 360
+    },
+    {
+      "worlds": 4,
+      "serial_symmetric": 809,
+      "persistent_assignments": 2128,
+      "pointed_assignments": 8512
+    }
+  ]
+}
